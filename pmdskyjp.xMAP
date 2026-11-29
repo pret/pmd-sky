@@ -1100,8 +1100,11 @@
                                                                                                                         119](PlaySpeedUpEffect,func) found in global overlay_29_022E4338.o
                                                                                                                       117](ov29_022E41F0,func) found in global overlay_29_022E41F0.o
                                                                                                                       117](ChangeMonsterAnimationToHurt,func) found in global overlay_29_023047B8.o
+                                                                                                                      117](ov29_022E4290,func) found in global overlay_29_022E41F0.o
                                                                                                                       117](ov29_022E4D24,func) found in global overlay_29_022E4B8C.o
+                                                                                                                      117](ov29_022E42E0,func) found in global overlay_29_022E41F0.o
                                                                                                                       117](DefenderAbilityIsActive__02311B94,func) found in global overlay_29_02311BF8.o
+                                                                                                                      117](ov29_022E42E4,func) found in global overlay_29_022E41F0.o
                                                                                                                       117](ChangeShayminForme,func) found in global overlay_29_0231B33C.o
                                                                                                                       117](ov29_022E4C4C,func) found in global overlay_29_022E4B8C.o
                                                                                                                       117](ExclusiveItemEffectIsActiveWithLogging,func) found in global move_orb_effects.o
@@ -1109,6 +1112,7 @@
                                                                                                                       117](ov29_022E43D8,func) found in global overlay_29_022E4338.o
                                                                                                                       117](ItemIsActive__02311BF8,func) found in global overlay_29_02311BF8.o
                                                                                                                       117](ov29_022E4388,func) found in global overlay_29_022E4338.o
+                                                                                                                      117](ov29_022E4294,func) found in global overlay_29_022E41F0.o
                                                                                                                       117](PlayAttractHitEffect,func) found in global overlay_29_022E4B8C.o
                                                                                                                       117](ov29_022E4428,func) found in global overlay_29_022E4338.o
                                                                                                                       117](ov29_022E4BB4,func) found in global overlay_29_022E4B8C.o
@@ -1340,6 +1344,7 @@
                                                                                                                                           137](FindUnoccupiedTileWithin3,func) found in global overlay_29_022E99F0.o
                                                                                                                                         135](EntityIsValid__0232017C,func) found in global overlay_29_0232017C.o
                                                                                                                                        134](TryInflictParalysisStatus,func) found in global move_orb_effects.o
+                                                                                                                                        135](PlayParalysisEffect,func) found in global overlay_29_022E41F0.o
                                                                                                                                        134](DungeonRandOutcomeUserTargetInteraction,func) found in global overlay_29_02324698.o
                                                                                                                                        134](DealDamage,func) found in global overlay_29_02332A70.o
                                                                                                                                       133](GetMoveMaxGinsengBoost,func) found in global moves.o
@@ -37946,18 +37951,20 @@
   022E584C 00000000 .text   $a	(overlay_29_022E41CC.o)
   022E584C 00000014 .text   ov29_022E41DC	(overlay_29_022E41CC.o)
   022E585C 00000000 .text   $d	(overlay_29_022E41CC.o)
-  022E5860 00000050 .text   ov29_022E41F0	(overlay_29_022E41F0.o)
   022E5860 00000000 .text   $a	(overlay_29_022E41F0.o)
-  022E5860 000000F8 .text   .text	(overlay_29_022E41F0.o)
+  022E5860 00000050 .text   ov29_022E41F0	(overlay_29_022E41F0.o)
   022E58AC 00000000 .text   $d	(overlay_29_022E41F0.o)
   022E58B0 00000000 .text   $a	(overlay_29_022E41F0.o)
   022E58B0 00000050 .text   PlayParalysisEffect	(overlay_29_022E41F0.o)
   022E58FC 00000000 .text   $d	(overlay_29_022E41F0.o)
-  022E5900 00000000 .text   $a	(overlay_29_022E41F0.o)
   022E5900 00000004 .text   ov29_022E4290	(overlay_29_022E41F0.o)
+  022E5900 00000000 .text   $a	(overlay_29_022E41F0.o)
   022E5904 0000004C .text   ov29_022E4294	(overlay_29_022E41F0.o)
+  022E5904 00000000 .text   $a	(overlay_29_022E41F0.o)
   022E5950 00000004 .text   ov29_022E42E0	(overlay_29_022E41F0.o)
+  022E5950 00000000 .text   $a	(overlay_29_022E41F0.o)
   022E5954 00000004 .text   ov29_022E42E4	(overlay_29_022E41F0.o)
+  022E5954 00000000 .text   $a	(overlay_29_022E41F0.o)
   022E5958 00000050 .text   PlayEffectAnimationEntityStandard	(overlay_29_022E4338.o)
   022E5958 00000000 .text   $a	(overlay_29_022E4338.o)
   022E59A8 00000000 .text   $a	(overlay_29_022E4338.o)
