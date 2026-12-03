@@ -3,7 +3,7 @@
 
 #include "dungeon_mode.h"
 
-void ov29_022E41F0(struct entity *entity);
+void PlayPetrifiedEffect(struct entity *entity);
 void PlayParalysisEffect(struct entity *entity);
 void ov29_022E4290(void);
 void ov29_022E4294(struct entity *entity);

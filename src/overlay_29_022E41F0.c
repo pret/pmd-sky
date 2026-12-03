@@ -3,7 +3,7 @@
 
 extern s32 GetEffectAnimationWanOffset(s32 id);
 
-void ov29_022E41F0(struct entity *entity)
+void PlayPetrifiedEffect(struct entity *entity)
 {
     PlayEffectAnimationEntity(entity, 0x1A7, TRUE, GetEffectAnimationWanOffset(0x1A7),
                               2, 0, DIR_NONE, NULL);

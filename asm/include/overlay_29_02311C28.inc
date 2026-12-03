@@ -26,7 +26,7 @@
 .public LogMessageByIdWithPopupCheckUserTarget
 .public MonsterIsType
 .public ov10_022C4898
-.public ov29_022E41F0
+.public PlayPetrifiedEffect
 .public ov29_022E4290
 .public ov29_022E4294
 .public ov29_022E42E0

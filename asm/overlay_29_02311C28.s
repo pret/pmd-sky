@@ -1881,7 +1881,7 @@ TryInflictPetrifiedStatus: ; 0x0231346C
 	cmp r0, #0
 	ldmneia sp!, {r3, r4, r5, r6, r7, r8, sb, pc}
 	mov r0, r5
-	bl ov29_022E41F0
+	bl PlayPetrifiedEffect
 	ldr r4, [r5, #0xb4]
 	ldrb r0, [r4, #0xc4]
 	add r0, r0, #0xfd
