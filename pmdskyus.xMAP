@@ -1252,7 +1252,7 @@
                                                                                                                          120](DungeonRandRange,func) found in global dg_random.o
                                                                                                                          120](RoundUpDiv256,func) found in global main_02001894.o
                                                                                                                         119](PlaySpeedUpEffect,func) found in global overlay_29_022E4338.o
-                                                                                                                      117](ov29_022E41F0,func) found in global overlay_29_022E41F0.o
+                                                                                                                      117](PlayPetrifiedEffect,func) found in global overlay_29_022E41F0.o
                                                                                                                       117](ChangeMonsterAnimationToHurt,func) found in global overlay_29_023047B8.o
                                                                                                                       117](ov29_022E4290,func) found in global overlay_29_022E41F0.o
                                                                                                                       117](ov29_022E4D24,func) found in global overlay_29_022E4B8C.o
@@ -37764,7 +37764,7 @@
   022E41DC 00000014 .text   ov29_022E41DC	(overlay_29_022E41CC.o)
   022E41EC 00000000 .text   $d	(overlay_29_022E41CC.o)
   022E41F0 00000000 .text   $a	(overlay_29_022E41F0.o)
-  022E41F0 00000050 .text   ov29_022E41F0	(overlay_29_022E41F0.o)
+  022E41F0 00000050 .text   PlayPetrifiedEffect	(overlay_29_022E41F0.o)
   022E423C 00000000 .text   $d	(overlay_29_022E41F0.o)
   022E4240 00000000 .text   $a	(overlay_29_022E41F0.o)
   022E4240 00000050 .text   PlayParalysisEffect	(overlay_29_022E41F0.o)
