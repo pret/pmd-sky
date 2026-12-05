@@ -1859,7 +1859,7 @@
                                                                                                                             123](ov29_022F0534,func) found in global overlay_29_022F0590.o
                                                                                                                              124](EntityIsValid__022F0590,func) found in global overlay_29_022F0590.o
                                                                                                                             123](TalkToSecretBazaarNpcStandard,func) found in global overlay_29_022F0590.o
-                                                                                                                            123](ov29_0234969C,func) found in global overlay_29_02349688.o
+                                                                                                                            123](SetHiddenOutlawDefeatedMessage,func) found in global overlay_29_02349688.o
                                                                                                                             123](TrySpawnEnemyItemDrop,func) found in global overlay_29_0230F8AC.o
                                                                                                                              124](TreasureBoxDropsEnabled,func) found in global dungeon_recruitment_2.o
                                                                                                                              124](ExclusiveItemEffectIsActive__0230F8AC,func) found in global overlay_29_0230F8AC.o
@@ -1902,7 +1902,7 @@
                                                                                                                            122](ov29_022E3F24,func) found in global overlay_29_022E3F20.o
                                                                                                                            122](ov29_022E40C0,func) found in global overlay_29_022E406C.o
                                                                                                                            122](ov29_022E57D4,func) found in global overlay_29_022E563C.o
-                                                                                                                           122](ov29_023380FC,func) found in global overlay_29_02338350.o
+                                                                                                                           122](GetSurroundingEnemies,func) found in global overlay_29_02338350.o
                                                                                                                            122](ov29_0230F728,func) found in global overlay_29_0230F810.o
                                                                                                                            122](ov29_022E45D0,func) found in global overlay_29_022E45B8.o
                                                                                                                         119](ExclusiveItemEffectIsActive__02311064,func) found in global overlay_29_02311010.o
@@ -1929,7 +1929,7 @@
                                                                                                                    114](GenerateDungeonRngSeed,func) found in global overlay_29_022EA968.o
                                                                                                                    114](InitDungeonRng,func) found in global dg_random.o
                                                                                                                    114](ov29_0234BB38,func) found in global overlay_29_0234BA54.o
-                                                                                                                   114](ov29_02334DA8,func) found in global overlay_29_02334D58.o
+                                                                                                                   114](InitNaturalWeather,func) found in global overlay_29_02334D58.o
                                                                                                                     115](TryWeatherFormChange,func) found in global overlay_29_023350D8.o
                                                                                                                      116](EntityIsValid__023350D8,func) found in global overlay_29_023350D8.o
                                                                                                                     115](PlayWeatherEffects,func) found in global overlay_29_022E563C.o
@@ -2051,7 +2051,7 @@
                                                                                                                      116](GetHiddenStairsField,func) found in global overlay_29_02338850.o
                                                                                                                      116](PlayStairsSfx,func) found in global overlay_29_022E563C.o
                                                                                                                      116](AiUseMove,func) found in global overlay_29_0231A8A0.o
-                                                                                                                     116](ov29_02337CCC,func) found in global overlay_29_02337CCC.o
+                                                                                                                     116](PrepareAbsoluteMoverSmash,func) found in global overlay_29_02337CCC.o
                                                                                                                      116](ov29_02304D20,func) found in global overlay_29_023047B8.o
                                                                                                                      116](ov29_023085DC,func) found in global overlay_29_023085DC.o
                                                                                                                      116](SetMessageLogGroupStartFlag,func) found in global overlay_29_0234B024.o
@@ -2155,7 +2155,7 @@
                                                                                                       101](GetCurrentMeId,func) found in global audio.o
                                                                                                     99](IsJirachiChallengeFloor,func) found in global overlay_29_02349314.o
                                                                                                     99](ov29_023491B8,func) found in global overlay_29_02349188.o
-                                                                                                    99](ov29_023496B0,func) found in global overlay_29_02349688.o
+                                                                                                    99](GetHiddenOutlawDefeatedMessage,func) found in global overlay_29_02349688.o
                                                                                                     99](GetTargetMonsterNotFoundFlag,func) found in global overlay_29_023496D8.o
                                                                                                     99](IsDestinationFloor,func) found in global overlay_29_02349208.o
                                                                                                     99](ov29_022E8244,func) found in global overlay_29_022E869C.o
@@ -2275,7 +2275,7 @@
                                                                               77](GetStatBoostsForMonsterSummary,func) found in global main_0205A430.o
                                                                                78](sub_0205B120,func) found in global main_0205B0B8.o
                                                                               77](JoinedAtRangeCheck,func) found in global dungeon_recruitment_2.o
-                                                                              77](ov29_02349688,func) found in global overlay_29_02349688.o
+                                                                              77](SetTargetEnemyDefeatedMessage,func) found in global overlay_29_02349688.o
                                                                               77](SetMissionTargetEnemyDefeated,func) found in global overlay_29_02349470.o
                                                                               77](IsOutlawOrChallengeRequestFloor,func) found in global overlay_29_02349188.o
                                                                             75](ov10_022C26A0,func) found in global overlay_10_022C2588.o
@@ -2865,7 +2865,7 @@
                                                                             75](sub_0201BD80,func) found in global main_0201BCCC.o
                                                                             75](sub_0201BD50,func) found in global main_0201BCCC.o
                                                                            74](sub_0201BD1C,func) found in global main_0201BCCC.o
-                                                                           74](ov29_022DC78C,func) found in global overlay_29_022DC684.o
+                                                                           74](GetMonsterStatusIconInfo,func) found in global overlay_29_022DC684.o
                                                                         71](ov29_0234BB44,func) found in global overlay_29_0234BA54.o
                                                                       69](ov29_022E47CC,func) found in global overlay_29_022E4704.o
                                                                       69](ov29_022E47C8,func) found in global overlay_29_022E4704.o
@@ -16425,7 +16425,7 @@
   022AB4AC 00000000 .bss    DEBUG_SPECIAL_EPISODE_NUMBER	(main_bss_022AB0AC.o)
   022AB4B0 00000000 .bss    KAOMADO_STREAM	(main_bss_022AB0AC.o)
   022AB4F8 00000000 .bss    _022AB4F8	(main_bss_022AB0AC.o)
-  022AB4FC 00000000 .bss    PENDING_DUNGEON_ID	(main_bss_022AB0AC.o)
+  022AB4FC 00000000 .bss    DUNGEON_INIT_MAIN	(main_bss_022AB0AC.o)
   022AB510 00000000 .bss    _022AB510	(main_bss_022AB0AC.o)
   022AB518 00000000 .bss    PENDING_MISSION_CLIENT	(main_bss_022AB0AC.o)
   022AB5A8 00000000 .bss    _022AB5A8	(main_bss_022AB0AC.o)
@@ -29552,7 +29552,7 @@
   022BF9CC 00000070 .text   ov10_022BF9CC	(overlay_10_022BCE44.o)
   022BFA38 00000000 .text   $d	(overlay_10_022BCE44.o)
   022BFA3C 00000000 .text   $a	(overlay_10_022BCE44.o)
-  022BFA3C 0000006C .text   ov10_022BFA3C	(overlay_10_022BCE44.o)
+  022BFA3C 0000006C .text   GetAttackAnimationId	(overlay_10_022BCE44.o)
   022BFAA8 000000C4 .text   ov10_022BFAA8	(overlay_10_022BCE44.o)
   022BFB64 00000000 .text   $d	(overlay_10_022BCE44.o)
   022BFB6C 00000000 .text   $a	(overlay_10_022BCE44.o)
@@ -30809,7 +30809,7 @@
   022EA0BC 00000000 .text   $a	(overlay_11_022EA024.o)
   022EA0BC 00000750 .text   ov11_022EA0BC	(overlay_11_022EA024.o)
   022EA7EC 00000000 .text   $d	(overlay_11_022EA024.o)
-  022EA80C 00000094 .text   ov11_022EA80C	(overlay_11_022EA024.o)
+  022EA80C 00000094 .text   RenderScreenFadeGroundMode	(overlay_11_022EA024.o)
   022EA80C 00000000 .text   $a	(overlay_11_022EA024.o)
   022EA89C 00000000 .text   $d	(overlay_11_022EA024.o)
   022EA8A0 00000034 .text   ov11_022EA8A0	(overlay_11_022EA024.o)
@@ -32026,7 +32026,7 @@
   02304ABC 00000000 .text   $d	(overlay_11_022FE5F8.o)
   02304AC4 0000001C .text   IsBagNotEmpty	(overlay_11_022FE5F8.o)
   02304AC4 00000000 .text   $a	(overlay_11_022FE5F8.o)
-  02304AE0 00000014 .text   ov11_02304AE0	(overlay_11_022FE5F8.o)
+  02304AE0 00000014 .text   InitBagMenu	(overlay_11_022FE5F8.o)
   02304AEC 00000000 .text   $d	(overlay_11_022FE5F8.o)
   02304AF4 00000000 .text   $a	(overlay_11_022FE5F8.o)
   02304AF4 0000002C .text   ov11_02304AF4	(overlay_11_022FE5F8.o)
@@ -37198,21 +37198,21 @@
   022DC77C 00000010 .text   ov29_022DC77C	(overlay_29_022DC684.o)
   022DC77C 00000000 .text   $a	(overlay_29_022DC684.o)
   022DC78C 00000000 .text   $a	(overlay_29_022DC684.o)
-  022DC78C 00000058 .text   ov29_022DC78C	(overlay_29_022DC684.o)
+  022DC78C 00000058 .text   GetMonsterStatusIconInfo	(overlay_29_022DC684.o)
   022DC7E0 00000000 .text   $d	(overlay_29_022DC684.o)
-  022DC7E4 0000003C .text   ov29_022DC7E4	(overlay_29_022DC7E4.o)
+  022DC7E4 0000003C .text   GetStatusIcon	(overlay_29_022DC7E4.o)
   022DC7E4 00000000 .text   $a	(overlay_29_022DC7E4.o)
   022DC7E4 00002278 .text   .text	(overlay_29_022DC7E4.o)
-  022DC820 00000884 .text   ov29_022DC820	(overlay_29_022DC7E4.o)
+  022DC820 00000884 .text   DisplayStatusIcon	(overlay_29_022DC7E4.o)
   022DD08C 00000000 .text   $d	(overlay_29_022DC7E4.o)
-  022DD0A4 00000474 .text   ov29_022DD0A4	(overlay_29_022DC7E4.o)
+  022DD0A4 00000474 .text   DisplayBottomScreenStatusIcon	(overlay_29_022DC7E4.o)
   022DD0A4 00000000 .text   $a	(overlay_29_022DC7E4.o)
   022DD500 00000000 .text   $d	(overlay_29_022DC7E4.o)
-  022DD518 0000009C .text   ov29_022DD518	(overlay_29_022DC7E4.o)
+  022DD518 0000009C .text   AnimateStatusIconType	(overlay_29_022DC7E4.o)
   022DD518 00000000 .text   $a	(overlay_29_022DC7E4.o)
   022DD5AC 00000000 .text   $d	(overlay_29_022DC7E4.o)
   022DD5B4 00000000 .text   $a	(overlay_29_022DC7E4.o)
-  022DD5B4 000001BC .text   ov29_022DD5B4	(overlay_29_022DC7E4.o)
+  022DD5B4 000001BC .text   LoadStatusIcons	(overlay_29_022DC7E4.o)
   022DD758 00000000 .text   $d	(overlay_29_022DC7E4.o)
   022DD770 00000000 .text   $a	(overlay_29_022DC7E4.o)
   022DD770 0000003C .text   ov29_022DD770	(overlay_29_022DC7E4.o)
@@ -37221,7 +37221,7 @@
   022DD7AC 00000000 .text   $a	(overlay_29_022DC7E4.o)
   022DD7D4 00000000 .text   $d	(overlay_29_022DC7E4.o)
   022DD7D8 00000000 .text   $a	(overlay_29_022DC7E4.o)
-  022DD7D8 00000050 .text   ov29_022DD7D8	(overlay_29_022DC7E4.o)
+  022DD7D8 00000050 .text   FillMonsterStatusIconInfo	(overlay_29_022DC7E4.o)
   022DD824 00000000 .text   $d	(overlay_29_022DC7E4.o)
   022DD828 00000000 .text   $a	(overlay_29_022DC7E4.o)
   022DD828 00000014 .text   ov29_022DD828	(overlay_29_022DC7E4.o)
@@ -37229,16 +37229,16 @@
   022DD83C 00000000 .text   $a	(overlay_29_022DC7E4.o)
   022DD83C 00000078 .text   ov29_022DD83C	(overlay_29_022DC7E4.o)
   022DD8B0 00000000 .text   $d	(overlay_29_022DC7E4.o)
-  022DD8B4 000001A0 .text   ov29_022DD8B4	(overlay_29_022DC7E4.o)
+  022DD8B4 000001A0 .text   AnimateAndDisplayStatusIcons	(overlay_29_022DC7E4.o)
   022DD8B4 00000000 .text   $a	(overlay_29_022DC7E4.o)
   022DDA50 00000000 .text   $d	(overlay_29_022DC7E4.o)
   022DDA54 00000114 .text   ov29_022DDA54	(overlay_29_022DC7E4.o)
   022DDA54 00000000 .text   $a	(overlay_29_022DC7E4.o)
   022DDB60 00000000 .text   $d	(overlay_29_022DC7E4.o)
-  022DDB68 00000030 .text   ov29_022DDB68	(overlay_29_022DC7E4.o)
+  022DDB68 00000030 .text   ClearMonsterStatusIconInfo	(overlay_29_022DC7E4.o)
   022DDB68 00000000 .text   $a	(overlay_29_022DC7E4.o)
   022DDB94 00000000 .text   $d	(overlay_29_022DC7E4.o)
-  022DDB98 00000068 .text   ov29_022DDB98	(overlay_29_022DC7E4.o)
+  022DDB98 00000068 .text   FillMonsterStatusIconInfoPosFields	(overlay_29_022DC7E4.o)
   022DDB98 00000000 .text   $a	(overlay_29_022DC7E4.o)
   022DDBFC 00000000 .text   $d	(overlay_29_022DC7E4.o)
   022DDC00 00000000 .text   $a	(overlay_29_022DC7E4.o)
@@ -41683,18 +41683,18 @@
   02334D08 00000000 .text   $a	(weather.o)
   02334D08 00000050 .text   GetApparentWeather	(weather.o)
   02334D54 00000000 .text   $d	(weather.o)
-  02334D58 00000050 .text   ov29_02334D58	(overlay_29_02334D58.o)
+  02334D58 00000050 .text   SetNewFloorWeather	(overlay_29_02334D58.o)
   02334D58 00000000 .text   $a	(overlay_29_02334D58.o)
   02334D58 00000380 .text   .text	(overlay_29_02334D58.o)
   02334DA4 00000000 .text   $d	(overlay_29_02334D58.o)
   02334DA8 00000000 .text   $a	(overlay_29_02334D58.o)
-  02334DA8 000000C8 .text   ov29_02334DA8	(overlay_29_02334D58.o)
+  02334DA8 000000C8 .text   InitNaturalWeather	(overlay_29_02334D58.o)
   02334E6C 00000000 .text   $d	(overlay_29_02334D58.o)
   02334E70 000001D4 .text   ov29_02334E70	(overlay_29_02334D58.o)
   02334E70 00000000 .text   $a	(overlay_29_02334D58.o)
   0233503C 00000000 .text   $d	(overlay_29_02334D58.o)
   02335044 00000000 .text   $a	(overlay_29_02334D58.o)
-  02335044 00000094 .text   ov29_02335044	(overlay_29_02334D58.o)
+  02335044 00000094 .text   HandleWeatherFormChanges	(overlay_29_02334D58.o)
   023350D4 00000000 .text   $d	(overlay_29_02334D58.o)
   023350D8 00000024 .text   EntityIsValid__023350D8	(overlay_29_023350D8.o)
   023350D8 00000000 .text   $a	(overlay_29_023350D8.o)
@@ -41831,8 +41831,8 @@
   02337CA8 00000000 .text   $a	(overlay_29_02337CA8.o)
   02337CCC 00000000 .text   $a	(overlay_29_02337CCC.o)
   02337CCC 00000160 .text   .text	(overlay_29_02337CCC.o)
-  02337CCC 0000009C .text   ov29_02337CCC	(overlay_29_02337CCC.o)
-  02337D68 000000C4 .text   ov29_02337D68	(overlay_29_02337CCC.o)
+  02337CCC 0000009C .text   PrepareAbsoluteMoverSmash	(overlay_29_02337CCC.o)
+  02337D68 000000C4 .text   AbsoluteMoverSmashWall	(overlay_29_02337CCC.o)
   02337E28 00000000 .text   $d	(overlay_29_02337CCC.o)
   02337E2C 00000000 .text   $a	(dungeon_map_access_1.o)
   02337E2C 00000068 .text   IsTileGround	(dungeon_map_access_1.o)
@@ -41852,7 +41852,7 @@
   0233804C 000000B0 .text   ov29_0233804C	(overlay_29_02338350.o)
   023380F4 00000000 .text   $d	(overlay_29_02338350.o)
   023380FC 00000000 .text   $a	(overlay_29_02338350.o)
-  023380FC 000000C4 .text   ov29_023380FC	(overlay_29_02338350.o)
+  023380FC 000000C4 .text   GetSurroundingEnemies	(overlay_29_02338350.o)
   023381BC 00000000 .text   $d	(overlay_29_02338350.o)
   023381C0 00000000 .text   $a	(overlay_29_02338350.o)
   023381C0 000000C8 .text   ov29_023381C0	(overlay_29_02338350.o)
@@ -42587,13 +42587,13 @@
   02349658 00000030 .text   ov29_02349658	(overlay_29_02349620.o)
   02349684 00000000 .text   $d	(overlay_29_02349620.o)
   02349688 00000000 .text   $a	(overlay_29_02349688.o)
-  02349688 00000014 .text   ov29_02349688	(overlay_29_02349688.o)
+  02349688 00000014 .text   SetTargetEnemyDefeatedMessage	(overlay_29_02349688.o)
   02349698 00000000 .text   $d	(overlay_29_02349688.o)
   0234969C 00000000 .text   $a	(overlay_29_02349688.o)
-  0234969C 00000014 .text   ov29_0234969C	(overlay_29_02349688.o)
+  0234969C 00000014 .text   SetHiddenOutlawDefeatedMessage	(overlay_29_02349688.o)
   023496AC 00000000 .text   $d	(overlay_29_02349688.o)
   023496B0 00000000 .text   $a	(overlay_29_02349688.o)
-  023496B0 00000014 .text   ov29_023496B0	(overlay_29_02349688.o)
+  023496B0 00000014 .text   GetHiddenOutlawDefeatedMessage	(overlay_29_02349688.o)
   023496C0 00000000 .text   $d	(overlay_29_02349688.o)
   023496C4 00000000 .text   $a	(overlay_29_023496D8.o)
   023496C4 00000014 .text   SetTargetMonsterNotFoundFlag	(overlay_29_023496D8.o)
@@ -43270,7 +43270,7 @@
   023502F0 00000000 .rodata ov29_023502F0	(overlay_29_rodata_0234FD04.o)
   023502F4 00000000 .rodata ov29_023502F4	(overlay_29_rodata_0234FD04.o)
   02350F88 00000000 .rodata ov29_02350F88	(overlay_29_rodata_0234FD04.o)
-  02350F8C 00000000 .rodata ov29_02350F8C	(overlay_29_rodata_0234FD04.o)
+  02350F8C 00000000 .rodata STATUS_ICON_INFO_TABLE	(overlay_29_rodata_0234FD04.o)
   02350F90 00000000 .rodata ov29_02350F90	(overlay_29_rodata_0234FD04.o)
   0235109C 00000000 .rodata ov29_0235109C	(overlay_29_rodata_0234FD04.o)
   023510B8 00000000 .rodata ov29_023510B8	(overlay_29_rodata_0234FD04.o)
@@ -43292,8 +43292,8 @@
   023511EC 00000000 .rodata STATUS_ICON_ARRAY_MIRACLE_EYE	(overlay_29_rodata_023510C8.o)
   023511FC 00000000 .rodata STATUS_ICON_ARRAY_LEECH_SEED	(overlay_29_rodata_023510C8.o)
   02351214 00000000 .rodata STATUS_ICON_ARRAY_LONG_TOSS	(overlay_29_rodata_023510C8.o)
-  0235122C 00000000 .rodata ov29_0235122C	(overlay_29_rodata_023510C8.o)
-  0235124C 00000000 .rodata ov29_0235124C	(overlay_29_rodata_023510C8.o)
+  0235122C 00000000 .rodata WEATHER_VFX_TABLE	(overlay_29_rodata_023510C8.o)
+  0235124C 00000000 .rodata WEATHER_VFX_TABLE_2	(overlay_29_rodata_023510C8.o)
   0235126C 00000000 .rodata STATUS_ICON_ARRAY_BLINDED	(overlay_29_rodata_023510C8.o)
   02351294 00000000 .rodata STATUS_ICON_ARRAY_BURN	(overlay_29_rodata_023510C8.o)
   023512BC 00000000 .rodata STATUS_ICON_ARRAY_SURE_SHOT	(overlay_29_rodata_023510C8.o)
@@ -43509,9 +43509,9 @@
   023534E0 00000000 .data   ov29_023534E0	(overlay_29_data_023534E0.o)
   023534E8 00000000 .data   ov29_023534E8	(overlay_29_data_023534E0.o)
   023534F0 00000000 .data   ov29_023534F0	(overlay_29_data_023534E0.o)
-  02353518 00000000 .data   ov29_02353518	(overlay_29_data_023534E0.o)
-  0235351C 00000000 .data   ov29_0235351C	(overlay_29_data_023534E0.o)
-  02353524 00000000 .data   ov29_02353524	(overlay_29_data_023534E0.o)
+  02353518 00000000 .data   STATUS_ICON_CONTROL_PTR	(overlay_29_data_023534E0.o)
+  0235351C 00000000 .data   BOTTOM_SCREEN_STATUS_ICON_OAM_OBJ	(overlay_29_data_023534E0.o)
+  02353524 00000000 .data   TOP_SCREEN_STATUS_ICON_OAM_OBJ	(overlay_29_data_023534E0.o)
   0235352C 00000000 .data   ov29_0235352C	(overlay_29_data_023534E0.o)
   02353530 00000000 .data   ov29_02353530	(overlay_29_data_023534E0.o)
   02353534 00000000 .data   ov29_02353534	(overlay_29_data_023534E0.o)
@@ -43581,7 +43581,7 @@
   02353860 00029170 .bss    .bss	(overlay_29_bss_02353860.o)
   02353880 00000000 .bss    ov29_02353880	(overlay_29_bss_02353860.o)
   023538B4 00000000 .bss    ov29_023538B4	(overlay_29_bss_02353860.o)
-  0236CEF0 00000000 .bss    ov29_0236CEF0	(overlay_29_bss_02353860.o)
+  0236CEF0 00000000 .bss    STATUS_ICON_CONTROL	(overlay_29_bss_02353860.o)
   0236D5EC 00000000 .bss    ov29_0236D5EC	(overlay_29_bss_02353860.o)
   023735EC 00000000 .bss    ov29_023735EC	(overlay_29_bss_02353860.o)
   023735F0 00000000 .bss    ov29_023735F0	(overlay_29_bss_02353860.o)
