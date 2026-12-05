@@ -54,8 +54,8 @@ extern const u16 ov29_02351194[4];
 // ME_WIND_LOUD, SE_FLOOR_EJECTION_WIND
 extern const u16 ov29_0235119C[4];
 extern const u16 WEATHER_SOUND_EFFECT_IDS[8];
-extern const s32 ov29_0235122C[8];
-extern const s32 ov29_0235124C[8];
+extern const s32 WEATHER_VFX_TABLE[8];
+extern const s32 WEATHER_VFX_TABLE_2[8];
 
 void ov29_022E563C(struct pixel_position *pixel_pos)
 {
@@ -388,7 +388,7 @@ void PlayWeatherEffects(enum weather_id weather, bool8 param_2)
     if (se_id != SE_NONE)
         PlaySeByIdIfShouldDisplayEntity(entity, se_id);
 
-    effect_id = ov29_0235122C[weather];
+    effect_id = WEATHER_VFX_TABLE[weather];
     if (effect_id < 0)
         return;
 
@@ -396,7 +396,7 @@ void PlayWeatherEffects(enum weather_id weather, bool8 param_2)
         PlayEffectAnimationEntity(entity, effect_id, 0, GetEffectAnimationWanOffset(effect_id),
                                   2, 0, -1, 0);
     } else {
-        alt_effect_id = ov29_0235124C[weather];
+        alt_effect_id = WEATHER_VFX_TABLE_2[weather];
         PlayEffectAnimationEntity(entity, alt_effect_id, 0,
                                   GetEffectAnimationWanOffset(alt_effect_id), 2, 0, -1, 0);
     }

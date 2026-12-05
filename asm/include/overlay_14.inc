@@ -15,6 +15,7 @@
 .public CreateTextBox
 .public Debug_Print0
 .public DrawTextInWindow
+.public FadeOutBgmVeneer
 .public FemaleToMaleForm
 .public GetHero
 .public GetHeroMemberIdx
@@ -60,11 +61,10 @@
 .public ShowDialogueBox
 .public ShowPortraitInPortraitBox
 .public ShowStringIdInDialogueBox
+.public StopBgmCommandVeneer
 .public StringFromId
 .public strlen
 .public sub_020063F4
-.public StopBgmCommandVeneer
-.public FadeOutBgmVeneer
 .public sub_0202BC60
 .public sub_0202F334
 .public sub_0202F954

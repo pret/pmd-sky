@@ -1,3 +1,3 @@
 #pragma once
 .public LoadScriptVariableValue
-.public PENDING_DUNGEON_ID
+.public DUNGEON_INIT_MAIN

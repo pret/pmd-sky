@@ -692,17 +692,17 @@ _0204E6F8: .word 0x000F1207
 
 	arm_func_start GetDungeonObjective
 GetDungeonObjective: ; 0x0204E6FC
-	ldr r0, _0204E708 ; =PENDING_DUNGEON_ID
+	ldr r0, _0204E708 ; =DUNGEON_INIT_MAIN
 	ldrsb r0, [r0, #0xd]
 	bx lr
 	.align 2, 0
-_0204E708: .word PENDING_DUNGEON_ID
+_0204E708: .word DUNGEON_INIT_MAIN
 	arm_func_end GetDungeonObjective
 
 	arm_func_start sub_0204E70C
 sub_0204E70C: ; 0x0204E70C
 	stmdb sp!, {r4, lr}
-	ldr r0, _0204E75C ; =PENDING_DUNGEON_ID
+	ldr r0, _0204E75C ; =DUNGEON_INIT_MAIN
 	ldrsb r4, [r0, #0xd]
 	and r1, r4, #0xff
 	cmp r1, #1
@@ -725,40 +725,40 @@ _0204E754:
 	mov r0, r4
 	ldmia sp!, {r4, pc}
 	.align 2, 0
-_0204E75C: .word PENDING_DUNGEON_ID
+_0204E75C: .word DUNGEON_INIT_MAIN
 	arm_func_end sub_0204E70C
 
 	arm_func_start GetDungeonIdx
 GetDungeonIdx: ; 0x0204E760
-	ldr r0, _0204E76C ; =PENDING_DUNGEON_ID
+	ldr r0, _0204E76C ; =DUNGEON_INIT_MAIN
 	ldrsh r0, [r0, #2]
 	bx lr
 	.align 2, 0
-_0204E76C: .word PENDING_DUNGEON_ID
+_0204E76C: .word DUNGEON_INIT_MAIN
 	arm_func_end GetDungeonIdx
 
 	arm_func_start GetDungeonId
 GetDungeonId: ; 0x0204E770
-	ldr r0, _0204E77C ; =PENDING_DUNGEON_ID
+	ldr r0, _0204E77C ; =DUNGEON_INIT_MAIN
 	ldrb r0, [r0]
 	bx lr
 	.align 2, 0
-_0204E77C: .word PENDING_DUNGEON_ID
+_0204E77C: .word DUNGEON_INIT_MAIN
 	arm_func_end GetDungeonId
 
 	arm_func_start GetDungeonStartingFloor
 GetDungeonStartingFloor: ; 0x0204E780
-	ldr r0, _0204E78C ; =PENDING_DUNGEON_ID
+	ldr r0, _0204E78C ; =DUNGEON_INIT_MAIN
 	ldrb r0, [r0, #0x14]
 	bx lr
 	.align 2, 0
-_0204E78C: .word PENDING_DUNGEON_ID
+_0204E78C: .word DUNGEON_INIT_MAIN
 	arm_func_end GetDungeonStartingFloor
 
 	arm_func_start LoadDungeonInitMain
 LoadDungeonInitMain: ; 0x0204E790
 	stmdb sp!, {r4, lr}
-	ldr lr, _0204E7B4 ; =PENDING_DUNGEON_ID
+	ldr lr, _0204E7B4 ; =DUNGEON_INIT_MAIN
 	mov r4, r0
 	mov ip, #0xb
 _0204E7A0:
@@ -768,23 +768,23 @@ _0204E7A0:
 	bne _0204E7A0
 	ldmia sp!, {r4, pc}
 	.align 2, 0
-_0204E7B4: .word PENDING_DUNGEON_ID
+_0204E7B4: .word DUNGEON_INIT_MAIN
 	arm_func_end LoadDungeonInitMain
 
 	arm_func_start sub_0204E7B8
 sub_0204E7B8: ; 0x0204E7B8
 	stmdb sp!, {r3, lr}
-	ldr r1, _0204E8E0 ; =PENDING_DUNGEON_ID
+	ldr r1, _0204E8E0 ; =DUNGEON_INIT_MAIN
 	mov r0, #0
 	ldrsb r2, [r1, #0xd]
 	mov r1, #0x28
 	bl SaveScriptVariableValue
-	ldr r1, _0204E8E0 ; =PENDING_DUNGEON_ID
+	ldr r1, _0204E8E0 ; =DUNGEON_INIT_MAIN
 	mov r0, #0
 	ldrsh r2, [r1, #2]
 	mov r1, #0x27
 	bl SaveScriptVariableValue
-	ldr r1, _0204E8E0 ; =PENDING_DUNGEON_ID
+	ldr r1, _0204E8E0 ; =DUNGEON_INIT_MAIN
 	mov r0, #0
 	ldrsh r2, [r1, #2]
 	mov r1, #0x29
@@ -797,7 +797,7 @@ sub_0204E7B8: ; 0x0204E7B8
 	mov r1, #0x2b
 	mov r2, #6
 	bl SaveScriptVariableValue
-	ldr r0, _0204E8E0 ; =PENDING_DUNGEON_ID
+	ldr r0, _0204E8E0 ; =DUNGEON_INIT_MAIN
 	ldrsb r0, [r0, #0xd]
 	cmp r0, #3
 	addls pc, pc, r0, lsl #2
@@ -812,13 +812,13 @@ _0204E83C:
 	mov r1, #0x27
 	mov r2, #0xd7
 	bl SaveScriptVariableValue
-	ldr r0, _0204E8E0 ; =PENDING_DUNGEON_ID
+	ldr r0, _0204E8E0 ; =DUNGEON_INIT_MAIN
 	ldr r1, _0204E8E4 ; =PENDING_MISSION_CLIENT
 	ldrb r0, [r0]
 	bl sub_0205F00C
 	cmp r0, #0
 	beq _0204E8D4
-	ldr r1, _0204E8E0 ; =PENDING_DUNGEON_ID
+	ldr r1, _0204E8E0 ; =DUNGEON_INIT_MAIN
 	ldrb r1, [r1, #0x1d]
 	cmp r1, #0
 	beq _0204E8A0
@@ -827,14 +827,14 @@ _0204E83C:
 	ldr r1, _0204E8E8 ; =CLIENT_LEVEL_TABLE
 	mov r0, r0, lsl #1
 	ldrsh r1, [r1, r0]
-	ldr r3, _0204E8E0 ; =PENDING_DUNGEON_ID
+	ldr r3, _0204E8E0 ; =DUNGEON_INIT_MAIN
 	mov ip, #1
 	ldr r0, _0204E8E4 ; =PENDING_MISSION_CLIENT
 	mov r2, #0
 	strb ip, [r3, #0x1d]
 	bl ApplyLevelUpBoostsToGroundMonster
 _0204E8A0:
-	ldr r0, _0204E8E0 ; =PENDING_DUNGEON_ID
+	ldr r0, _0204E8E0 ; =DUNGEON_INIT_MAIN
 	mov r1, #1
 	strb r1, [r0, #0xf]
 	b _0204E8D4
@@ -843,17 +843,17 @@ _0204E8B0:
 	mov r1, #0x27
 	mov r2, #0xd6
 	bl SaveScriptVariableValue
-	ldr r1, _0204E8E0 ; =PENDING_DUNGEON_ID
+	ldr r1, _0204E8E0 ; =DUNGEON_INIT_MAIN
 	mov r0, #0
 	ldrsb r2, [r1, #0x12]
 	mov r1, #0x29
 	bl SaveScriptVariableValue
 _0204E8D4:
-	ldr r0, _0204E8E0 ; =PENDING_DUNGEON_ID
+	ldr r0, _0204E8E0 ; =DUNGEON_INIT_MAIN
 	ldrsb r0, [r0, #0xd]
 	ldmia sp!, {r3, pc}
 	.align 2, 0
-_0204E8E0: .word PENDING_DUNGEON_ID
+_0204E8E0: .word DUNGEON_INIT_MAIN
 _0204E8E4: .word PENDING_MISSION_CLIENT
 _0204E8E8: .word CLIENT_LEVEL_TABLE
 	arm_func_end sub_0204E7B8
@@ -863,7 +863,7 @@ sub_0204E8EC: ; 0x0204E8EC
 	stmdb sp!, {r4, lr}
 	movs r4, r0
 	beq _0204E920
-	ldr lr, _0204E944 ; =PENDING_DUNGEON_ID
+	ldr lr, _0204E944 ; =DUNGEON_INIT_MAIN
 	mov ip, #0xb
 _0204E900:
 	ldmia r4!, {r0, r1, r2, r3}
@@ -876,7 +876,7 @@ _0204E900:
 	ldmia sp!, {r4, pc}
 _0204E920:
 	mov r3, #0
-	ldr r0, _0204E944 ; =PENDING_DUNGEON_ID
+	ldr r0, _0204E944 ; =DUNGEON_INIT_MAIN
 	sub r2, r3, #1
 	strb r2, [r0, #0xd]
 	ldr r1, _0204E948 ; =_022AB4F8
@@ -885,7 +885,7 @@ _0204E920:
 	strh r2, [r0, #2]
 	ldmia sp!, {r4, pc}
 	.align 2, 0
-_0204E944: .word PENDING_DUNGEON_ID
+_0204E944: .word DUNGEON_INIT_MAIN
 _0204E948: .word _022AB4F8
 	arm_func_end sub_0204E8EC
 
@@ -893,13 +893,13 @@ _0204E948: .word _022AB4F8
 SetEnterDungeon: ; 0x0204E94C
 	stmdb sp!, {r3, lr}
 	mov r1, r0
-	ldr r0, _0204E96C ; =PENDING_DUNGEON_ID
+	ldr r0, _0204E96C ; =DUNGEON_INIT_MAIN
 	bl InitDungeonInit
 	ldr r0, _0204E970 ; =_022AB4F8
 	mov r1, #1
 	strb r1, [r0]
 	ldmia sp!, {r3, pc}
 	.align 2, 0
-_0204E96C: .word PENDING_DUNGEON_ID
+_0204E96C: .word DUNGEON_INIT_MAIN
 _0204E970: .word _022AB4F8
 	arm_func_end SetEnterDungeon

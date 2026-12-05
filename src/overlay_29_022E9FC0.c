@@ -82,7 +82,7 @@ extern s32 GetAlertBoxLoadingStatus(void);
 extern void ov29_022DE134(s32 param_1, s32 param_2, struct rgba *param_3, u8 param_4);
 extern void ov29_022ED800(struct dungeon_generation_info *param_1, u8 param_2,
                    struct display_data *param_3);
-extern void ov29_022DD8B4(struct position *param_1);
+extern void AnimateAndDisplayStatusIcons(struct position *param_1);
 
 u8 ov29_022E9FC0(void)
 {
@@ -178,7 +178,7 @@ void ov29_022EA008(void)
         }
         RenderWeather3D();
         ov29_022E8C10();
-        ov29_022DD8B4(&DUNGEON_PTR[0]->display_data.camera_pixel_pos);
+        AnimateAndDisplayStatusIcons(&DUNGEON_PTR[0]->display_data.camera_pixel_pos);
     }
     DUNGEON_FRAMES_PASSED.field_0x0++;
 }

@@ -12,7 +12,7 @@
 .public ov29_022DEB40
 .public ov29_02349188
 .public ov29_02349658
+.public SetDungeonMusicOverrideEvent
 .public SetForcedLossReason
 .public SetHiddenFloorField
 .public SetHiddenStairsField
-.public SetDungeonMusicOverrideEvent

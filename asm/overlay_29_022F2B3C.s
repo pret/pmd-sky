@@ -795,7 +795,7 @@ CheckLeaderTile: ; 0x022F3634
 	cmp r0, #0
 	bne _022F3698
 	add r0, r4, #4
-	bl ov29_02337D68
+	bl AbsoluteMoverSmashWall
 _022F3698:
 	ldrh r0, [r5]
 	tst r0, #0x200

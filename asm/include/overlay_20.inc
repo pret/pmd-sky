@@ -49,6 +49,7 @@
 .public ov11_0230D220
 .public ov11_0230D71C
 .public ov11_0230DB58
+.public PlayMeByIdVeneer
 .public PlayUiSound
 .public PreprocessStringFromId
 .public Rand16Bit
@@ -78,7 +79,6 @@
 .public sub_020125CC
 .public sub_0201271C
 .public sub_02012874
-.public PlayMeByIdVeneer
 .public sub_02025D50
 .public sub_02027B1C
 .public sub_0202A03C

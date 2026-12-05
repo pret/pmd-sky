@@ -3,8 +3,8 @@
 
 	.text
 
-	arm_func_start ov29_02334D58
-ov29_02334D58: ; 0x02334D58
+	arm_func_start SetNewFloorWeather
+SetNewFloorWeather: ; 0x02334D58
 	stmdb sp!, {r3, lr}
 	bl IsSecretFloor
 	cmp r0, #0
@@ -23,7 +23,7 @@ ov29_02334D58: ; 0x02334D58
 	bl DungeonRandInt
 	and r0, r0, #0xff
 _02334D8C:
-	bl ov29_02334DA8
+	bl InitNaturalWeather
 	bl TryActivateArtificialWeatherAbilities
 	mov r0, #0
 	mov r1, #1
@@ -31,10 +31,10 @@ _02334D8C:
 	ldmia sp!, {r3, pc}
 	.align 2, 0
 _02334DA4: .word DUNGEON_PTR
-	arm_func_end ov29_02334D58
+	arm_func_end SetNewFloorWeather
 
-	arm_func_start ov29_02334DA8
-ov29_02334DA8: ; 0x02334DA8
+	arm_func_start InitNaturalWeather
+InitNaturalWeather: ; 0x02334DA8
 #ifdef JAPAN
 #define OV29_02334DA8_OFFSET -0xA4
 #else
@@ -103,7 +103,7 @@ _02334E34:
 	bx lr
 	.align 2, 0
 _02334E6C: .word DUNGEON_PTR
-	arm_func_end ov29_02334DA8
+	arm_func_end InitNaturalWeather
 
 	arm_func_start ov29_02334E70
 ov29_02334E70: ; 0x02334E70
@@ -231,15 +231,15 @@ _02335014:
 	ldr r1, _0233503C ; =ov29_02353562
 	ldr r0, [sp]
 	strb fp, [r1]
-	bl ov29_02335044
+	bl HandleWeatherFormChanges
 	ldmia sp!, {r3, r4, r5, r6, r7, r8, sb, sl, fp, pc}
 	.align 2, 0
 _0233503C: .word ov29_02353562
 _02335040: .word DUNGEON_PTR
 	arm_func_end ov29_02334E70
 
-	arm_func_start ov29_02335044
-ov29_02335044: ; 0x02335044
+	arm_func_start HandleWeatherFormChanges
+HandleWeatherFormChanges: ; 0x02335044
 	stmdb sp!, {r4, r5, r6, lr}
 	ldr r1, _023350D4 ; =DUNGEON_PTR
 	mov r5, r0
@@ -295,4 +295,4 @@ _023350C4:
 	ldmia sp!, {r4, r5, r6, pc}
 	.align 2, 0
 _023350D4: .word DUNGEON_PTR
-	arm_func_end ov29_02335044
+	arm_func_end HandleWeatherFormChanges

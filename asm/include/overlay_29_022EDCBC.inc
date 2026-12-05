@@ -20,8 +20,8 @@
 .public LogMessageByIdWithPopupCheckUser
 .public LogMessageByIdWithPopupCheckUserTarget
 .public LogMessageByIdWithPopupCheckUserUnknown
-.public PlayTrapActivationEffect
 .public PlaySeByIdIfShouldDisplayEntity
+.public PlayTrapActivationEffect
 .public SpawnTrap
 .public SubstitutePlaceholderStringTags
 .public TRAP_BUSTER_ACTIVATION_CHANCE

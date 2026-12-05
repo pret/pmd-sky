@@ -1,6 +1,6 @@
 #include "overlay_29_022DC684.h"
 
-extern struct unk_02353518 *ov29_02353518;
+extern struct unk_02353518 *STATUS_ICON_CONTROL_PTR;
 
 extern void FreeMapAndTeam(void);
 
@@ -86,13 +86,13 @@ void ov29_022DC77C(void)
     ov10_022C096C();
 }
 
-u8 * ov29_022DC78C(s32 id)
+u8 * GetMonsterStatusIconInfo(s32 id)
 {
     s32 i;
     u8 *base;
     s32 off;
 
-    base = (u8 *) ov29_02353518;
+    base = (u8 *) STATUS_ICON_CONTROL_PTR;
 
     for (i = 0; i < 22; i++) {
         off = i * 0x50;

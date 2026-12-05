@@ -50,6 +50,8 @@
 .public ov16_0238CE04
 .public ov16_0238CE28
 .public OVERLAY16_UNKNOWN_POINTER__NA_238CE40
+.public PlayMeByIdVeneer
+.public PlaySeByIdVolumeVeneer
 .public PreprocessString
 .public Rand16Bit
 .public RemoveItemInStorage
@@ -64,13 +66,11 @@
 .public ShowKeyboard
 .public ShowPortraitInPortraitBox
 .public ShowStringIdInDialogueBox
+.public StopSeCommandVeneer
 .public StrcpySimple
 .public StrncpyName
 .public StrncpySimple
 .public StrncpySimpleNoPadSafe
-.public PlayMeByIdVeneer
-.public PlaySeByIdVolumeVeneer
-.public StopSeCommandVeneer
 .public sub_0202836C
 .public sub_0202F2C4
 .public sub_02037468

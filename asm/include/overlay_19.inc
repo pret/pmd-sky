@@ -75,6 +75,8 @@
 .public ov11_0230D220
 .public ov11_02311D6C
 .public ov11_02324DB0
+.public PlayMeByIdVeneer
+.public PlaySeByIdVolumeVeneer
 .public PlayUiSound
 .public PopInventoryMenuField0x1A3
 .public PreprocessString
@@ -93,8 +95,6 @@
 .public ShowPortraitInPortraitBox
 .public SortItemsInBag
 .public strcat
-.public PlayMeByIdVeneer
-.public PlaySeByIdVolumeVeneer
 .public sub_02020868
 .public sub_02039C2C
 .public sub_0203A51C

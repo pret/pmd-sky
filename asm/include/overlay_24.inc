@@ -38,6 +38,7 @@
 .public ov11_02306C9C
 .public ov11_0230D220
 .public ov11_02310BDC
+.public PlayMeByIdVeneer
 .public Rand16Bit
 .public ReturnEggExclusiveItem
 .public ReturnScriptMenuResultZero
@@ -51,13 +52,12 @@
 .public ShowPortraitInPortraitBox
 .public ShowStringIdInDialogueBox
 .public SpecialProcAddItemToBag
+.public StopSeCommandVeneer
 .public strcpy
 .public StrcpyName
 .public StrcpySimple
 .public StrncpySimple
 .public StrncpySimpleNoPadSafe
-.public PlayMeByIdVeneer
-.public StopSeCommandVeneer
 .public sub_02025304_JP
 .public sub_0202836C
 .public sub_0202F2C4

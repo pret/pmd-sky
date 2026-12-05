@@ -1583,6 +1583,9 @@
 .public _022BC870
 .public _022BC970
 .public ACTOR_LIST
+.public AudioCommandDispatcherLoop
+.public AudioCommandWorkerLoop
+.public AudioPlaybackMonitorLoop
 .public BaseFormsEqual
 .public Dgt_Hash2Transform
 .public DseTrackEvent_Dummy1Byte
@@ -1720,9 +1723,6 @@
 .public sub_020080C0
 .public sub_02008138
 .public sub_02008490
-.public AudioPlaybackMonitorLoop
-.public AudioCommandDispatcherLoop
-.public AudioCommandWorkerLoop
 .public sub_02054844
 .public sub_020560A4
 .public sub_0206063C

@@ -53,7 +53,6 @@
 .public ov29_022E4430
 .public ov29_022E4480
 .public ov29_022E456C
-.public PlayWhifferSe
 .public ov29_022E45CC
 .public ov29_022E465C
 .public ov29_022E4660
@@ -62,7 +61,6 @@
 .public ov29_022E466C
 .public ov29_022E4670
 .public ov29_022E4674
-.public PlayCurseSe
 .public ov29_022E46D0
 .public ov29_022E4714
 .public ov29_022E4718
@@ -79,7 +77,9 @@
 .public ov29_022E81F8
 .public ov29_02304830
 .public PERISH_SONG_TURN_RANGE
+.public PlayCurseSe
 .public PlayInvisifySe
+.public PlayWhifferSe
 .public SafeguardIsActive
 .public SET_DAMAGE_TURN_RANGE
 .public SetMessageLogPreprocessorArgsNumberVal

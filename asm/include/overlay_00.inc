@@ -79,6 +79,7 @@
 .public Dwci_RankingSessionProcess
 .public Dwci_RankingSessionShutdown
 .public EnableIrqFlag
+.public FadeOutAllAudio
 .public FS_CloseFile
 .public FS_FindArchive
 .public FS_InitFile
@@ -97,6 +98,7 @@
 .public HandleFadesVeneer
 .public HandleMenus
 .public HardwareInterrupt
+.public InitAudioCooldowns
 .public InitMenu
 .public InitWfcSettingsOverlay
 .public LoadOverlay
@@ -325,6 +327,7 @@
 .public PXI_SendWordByFifo
 .public PXI_SetFifoRecvCallback
 .public RandInt
+.public ResumeSoundDriverVeneer
 .public Rtc_ConvertDateTimeToSecond
 .public Rtc_GetDate
 .public Rtc_GetTime
@@ -351,11 +354,6 @@
 .public sub_0200BB60
 .public sub_0200BB74
 .public sub_0200BD14
-.public InitAudioCooldowns
-.public UpdateAudioCooldowns
-.public FadeOutAllAudio
-.public SuspendSoundDriverVeneer
-.public ResumeSoundDriverVeneer
 .public sub_0201BE28
 .public sub_0201BE84
 .public sub_0201BF4C
@@ -383,8 +381,10 @@
 .public sub_0205B77C
 .public sub_0205B80C
 .public sub_02079990
+.public SuspendSoundDriverVeneer
 .public Sys_IsMailboxPending
 .public Sys_WaitForVBlank
 .public Task_AbortSync
 .public UnloadOverlay
+.public UpdateAudioCooldowns
 .public WaitForever2

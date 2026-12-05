@@ -3,13 +3,13 @@
 .public ChangeDungeonMusic
 .public DUNGEON_PTR
 .public HandleFaint
+.public IsDungeonMusicOverrideEventInactive
 .public MemAlloc
 .public MemFree
 .public MemZero
 .public MESSAGE_LOG_INFO
 .public MissionExitPrompt
 .public MusicTableIdxToMusicId
-.public IsDungeonMusicOverrideEventInactive
 .public ov29_0234B130
 .public PlayStandardEscapeEffect__022E72A0
 .public SetDungeonMusicOverrideEvent

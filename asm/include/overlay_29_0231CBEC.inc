@@ -29,6 +29,7 @@
 .public GetActiveTeamMember
 .public GetApparentWeather
 .public GetDoughSeedFlag
+.public GetDungeonMusicOverrideEvent
 .public GetItemMoveId16
 .public GetMoveBasePower
 .public GetMoveMaxGinsengBoost
@@ -65,7 +66,6 @@
 .public ov29_022E5AE4
 .public ov29_022E5BD8
 .public ov29_022EA370
-.public GetDungeonMusicOverrideEvent
 .public ov29_022EFB20
 .public ov29_022EFB84
 .public ov29_022F05E4
@@ -88,10 +88,10 @@
 .public ResetLeaderActionFields
 .public RestoreAllMovePP
 .public SetDoughSeedFlag
+.public SetDungeonMusicOverrideEvent
 .public SetMessageLogPreprocessorArgsNumberVal
 .public SetMonsterActionFields
 .public SetPreprocessorArgsIdVal
-.public SetDungeonMusicOverrideEvent
 .public ShouldDisplayEntityWrapper
 .public SPATK_STAT_IDX
 .public sub_02050FF8

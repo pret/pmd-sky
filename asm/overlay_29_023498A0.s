@@ -1261,7 +1261,7 @@ ov29_0234A8BC: ; 0x0234A8BC
 	bl IsDestinationFloorWithHiddenOutlaw
 	cmp r0, #0
 	beq _0234A928
-	bl ov29_023496B0
+	bl GetHiddenOutlawDefeatedMessage
 	cmp r0, #0
 	beq _0234A918
 	bl GetItemToRetrieve

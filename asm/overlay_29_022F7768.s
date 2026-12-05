@@ -1121,7 +1121,7 @@ _022F83B4:
 	mov r0, #1
 	bl SetMissionTargetEnemyDefeated
 	mov r0, #1
-	bl ov29_02349688
+	bl SetTargetEnemyDefeatedMessage
 _022F83F4:
 	ldrb r0, [r7, #0x48]
 	cmp r0, #0xfa
@@ -1248,7 +1248,7 @@ _022F856C:
 	strb r0, [r4]
 _022F8594:
 	ldr r0, [r7, #0xb0]
-	bl ov29_022DDB68
+	bl ClearMonsterStatusIconInfo
 	ldr r0, _022F85D0 ; =DUNGEON_PTR
 	ldr r1, _022F85D4 ; =LEADER_PTR
 	mov r2, #0

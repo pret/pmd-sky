@@ -69,7 +69,7 @@ ov11_022EA0BC: ; 0x022EA0BC
 	ldr r0, _022EA7F8 ; =ov11_0238905C
 	movne r4, #0
 	ldrsh r0, [r0, #0x14]
-	bl ov11_022EA80C
+	bl RenderScreenFadeGroundMode
 	ldr r0, _022EA7FC ; =ov11_02389128
 	bl GetFadeStatus
 	cmp r0, #0
@@ -212,7 +212,7 @@ _022EA300:
 	ldr r0, _022EA7F8 ; =ov11_0238905C
 	movne r4, #0
 	ldrsh r0, [r0, #0x14]
-	bl ov11_022EA80C
+	bl RenderScreenFadeGroundMode
 	ldr r0, _022EA7FC ; =ov11_02389128
 	bl GetFadeStatus
 	cmp r0, #0
@@ -248,7 +248,7 @@ _022EA398:
 	bl HandleFadesVeneer
 	ldr r0, _022EA7F8 ; =ov11_0238905C
 	ldrsh r0, [r0, #0x14]
-	bl ov11_022EA80C
+	bl RenderScreenFadeGroundMode
 	ldr r0, _022EA7FC ; =ov11_02389128
 	bl HandleFadesVeneer
 	ldr r0, _022EA7FC ; =ov11_02389128
@@ -555,8 +555,8 @@ _022EA804: .word ov11_0238916C
 _022EA808: .word ov11_02388FD4
 	arm_func_end ov11_022EA0BC
 
-	arm_func_start ov11_022EA80C
-ov11_022EA80C: ; 0x022EA80C
+	arm_func_start RenderScreenFadeGroundMode
+RenderScreenFadeGroundMode: ; 0x022EA80C
 	stmdb sp!, {r4, lr}
 	mov r4, r0
 	mov r0, #1
@@ -596,7 +596,7 @@ _022EA864:
 	ldmia sp!, {r4, pc}
 	.align 2, 0
 _022EA89C: .word ov11_02388FD8
-	arm_func_end ov11_022EA80C
+	arm_func_end RenderScreenFadeGroundMode
 
 	arm_func_start ov11_022EA8A0
 ov11_022EA8A0: ; 0x022EA8A0

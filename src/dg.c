@@ -114,7 +114,7 @@ extern void ov10_022BDB80(u32 param_1, u16 param_2);
 extern void ov10_022BDBA4(u32 param_1, u16 param_2);
 extern void ov10_022BDBB0(u8 param_1);
 extern void ov10_022BDC0C(void);
-extern void ov29_022DD5B4(void);
+extern void LoadStatusIcons(void);
 extern void ov29_022DD7AC(void);
 extern void ov29_022DDE00(s32 param_1);
 extern void ov29_022DE15C(void);
@@ -169,9 +169,9 @@ extern void ov29_022FE2E4(void);
 extern void ov29_022FE4A8(void);
 extern void ov29_0231B39C(void *param_1);
 extern void ov29_0231B460(void);
-extern void ov29_02334D58(void);
-extern void ov29_02334DA8(enum weather_id weather);
-extern void ov29_02335044(bool8 value);
+extern void SetNewFloorWeather(void);
+extern void InitNaturalWeather(enum weather_id weather);
+extern void HandleWeatherFormChanges(bool8 value);
 extern void ov29_023359F8(bool8 value);
 extern void ov29_023362EC(void);
 extern void ov29_02336460(void);
@@ -566,14 +566,14 @@ s32 RunDungeon(struct dungeon_init *dungeon_init_data, struct dungeon *dungeon)
 
         if (init_field_0x4 == 0)
         {
-            ov29_02334DA8(WEATHER_CLEAR);
+            InitNaturalWeather(WEATHER_CLEAR);
         }
 
         ov29_023389C4(DUNGEON_PTR[0]->gen_info.tileset_id);
 
         ov29_02338A4C(DUNGEON_PTR[0]->weather.weather);
         ov29_022E8708();
-        ov29_022DD5B4();
+        LoadStatusIcons();
         ov29_023369F8();
         CopySpawnEntriesOnce();
         LoadMonsterSprites();
@@ -780,10 +780,10 @@ s32 RunDungeon(struct dungeon_init *dungeon_init_data, struct dungeon *dungeon)
 
             if (DUNGEON_PTR[0]->field_0x9 == FALSE)
             {
-                ov29_02334D58();
+                SetNewFloorWeather();
                 if (GetApparentWeather(0) != WEATHER_CLEAR)
                 {
-                    ov29_02335044(1);
+                    HandleWeatherFormChanges(1);
                 }
             }
 

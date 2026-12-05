@@ -26,7 +26,6 @@
 .public LogMessageByIdWithPopupCheckUserTarget
 .public MonsterIsType
 .public ov10_022C4898
-.public PlayPetrifiedEffect
 .public ov29_022E4290
 .public ov29_022E4294
 .public ov29_022E42E0
@@ -34,8 +33,6 @@
 .public ov29_022E4388
 .public ov29_022E43D8
 .public ov29_022E4428
-.public PlayNightmareSe
-.public PlayNappingSe
 .public ov29_022E4BB4
 .public ov29_022E4C4C
 .public ov29_022E4D24
@@ -43,6 +40,9 @@
 .public PETRIFIED_TURN_RANGE
 .public PlayAttractHitEffect
 .public PLAYER_PETRIFIED_TURN_RANGE
+.public PlayNappingSe
+.public PlayNightmareSe
+.public PlayPetrifiedEffect
 .public POISONED_TURN_RANGE
 .public SafeguardIsActive
 .public SECONDARY_TERRAIN_TYPES

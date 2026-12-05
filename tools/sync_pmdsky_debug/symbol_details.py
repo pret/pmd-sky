@@ -671,10 +671,12 @@ XMAP_TO_PMDSKY_DEBUG_SYMBOL_MAPPING = {
 
 # These symbols intentionally have the same address as another symbol in pmdsky-debug. Don't display warnings for them.
 IGNORE_DUPLICATE_SYMBOLS = set([
+    'DUNGEON_INIT_MAIN',
     'GUEST_MONSTER_DATA',
     'GUEST_MONSTER_BANETTE',
     'MT_TABLE',
     'MT_TABLE_INDEX',
+    'PENDING_DUNGEON_ID',
     'TWIST_LOW_BIT_MULTS',
 ])
 

@@ -1,6 +1,5 @@
 #pragma once
 .public InitRender3dElement64
-.public ov11_022EA80C
 .public ov11_022EA8A0
 .public ov11_022EBAE8
 .public ov11_022EBB14
@@ -14,6 +13,7 @@
 .public ov11_023890E4
 .public ov11_02389128
 .public ov11_0238916C
+.public RenderScreenFadeGroundMode
 .public sub_02008F4C
 .public sub_0200B894
 .public sub_0200B8B8

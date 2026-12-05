@@ -1881,7 +1881,7 @@ _02304310:
 	add r2, r2, #0x1a000
 	ldrb r3, [r2, #0x23c + OV29_02303F18_OFFSET_2]
 	add r2, sp, #0x28
-	bl ov29_022DDB98
+	bl FillMonsterStatusIconInfoPosFields
 	add r0, sp, #0x10
 	mov r1, r7
 	bl CopyStatusIconFlags
@@ -1896,7 +1896,7 @@ _02304310:
 	ldr r0, [r5, #0xb0]
 	ldr r2, [sp, #0x10]
 	ldr r3, [sp, #0x14]
-	bl ov29_022DD7D8
+	bl FillMonsterStatusIconInfo
 	mov r0, r7
 	mov r1, sl
 	bl UpdateLiveEffectsFromMonsterMoveEffects

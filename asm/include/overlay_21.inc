@@ -53,6 +53,7 @@
 .public ov11_0230D92C
 .public ov11_02310C2C
 .public PlaySeById
+.public PlaySeByIdVolumeVeneer
 .public PlayUiSound
 .public PopCroagunkItem
 .public PreprocessString
@@ -70,7 +71,6 @@
 .public ShowPortraitInPortraitBox
 .public ShowStringIdInDialogueBox
 .public SpecialProcAddItemToBag
-.public PlaySeByIdVolumeVeneer
 .public sub_02027B1C
 .public sub_0202836C
 .public sub_0202F2C4

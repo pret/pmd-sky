@@ -408,7 +408,7 @@ ov29_023250D4: ; 0x023250D4
 	bl GetMoveAnimationId
 	mov r1, r0
 	ldrsh r0, [r7, #4]
-	bl ov10_022BFA3C
+	bl GetAttackAnimationId
 	mov r4, r0
 	mov r0, sl
 	ldr r6, [sl, #0xb4]

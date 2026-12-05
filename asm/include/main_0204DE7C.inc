@@ -24,7 +24,7 @@
 .public LoadScriptVariableValue
 .public LoadScriptVariableValueAtIndex
 .public MemcpySimple
-.public PENDING_DUNGEON_ID
+.public DUNGEON_INIT_MAIN
 .public PENDING_MISSION_CLIENT
 .public SaveOptionsToCtx
 .public SaveScriptVariableValue

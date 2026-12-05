@@ -9,6 +9,7 @@
 .public DirectoryFileMngr_OpenDirectoryFile
 .public DoesNotSaveWhenEntering
 .public ExplorersOfSkyMain
+.public FadeOutAllAudio
 .public GetDungeonGroup
 .public GetDungeonId
 .public GetDungeonIdx
@@ -23,6 +24,7 @@
 .public GroundMainLoop
 .public HandleSir0Translation
 .public IncrementNbFriendRescues
+.public InitAudioCooldowns
 .public InitEventFlagScriptVars
 .public InitRender3dElement64
 .public IsBackgroundTileset
@@ -59,8 +61,6 @@
 .public SetMoneyCarried
 .public sub_02001AB0
 .public sub_0200C4CC
-.public InitAudioCooldowns
-.public FadeOutAllAudio
 .public sub_0201E774
 .public sub_0201F2A0
 .public sub_02048BFC

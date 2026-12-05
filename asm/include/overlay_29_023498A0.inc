@@ -15,6 +15,7 @@
 .public GetAcceptedMission
 .public GetEvoParameters
 .public GetForcedLossReason
+.public GetHiddenOutlawDefeatedMessage
 .public GetItemToDeliver
 .public GetItemToRetrieve
 .public GetLeader
@@ -37,6 +38,7 @@
 .public IsDestinationFloor
 .public IsDestinationFloorWithFleeingOutlaw
 .public IsDestinationFloorWithHiddenOutlaw
+.public IsDungeonMusicOverrideEventInactive
 .public IsExperienceLocked
 .public IsJirachiChallengeFloor
 .public IsMePlaying
@@ -46,12 +48,10 @@
 .public MusicTableIdxToMusicId
 .public ov29_022E550C
 .public ov29_022E8244
-.public IsDungeonMusicOverrideEventInactive
 .public ov29_022FA3D4
 .public ov29_02344B9C
 .public ov29_02348888
 .public ov29_023491B8
-.public ov29_023496B0
 .public ov29_0234AEE8
 .public ov29_0234AF34
 .public ov29_0234D630
@@ -66,10 +66,10 @@
 .public RemoveEmptyItemsInBagWrapper
 .public RemoveGroundItem
 .public SetDungeonEscapeFields
+.public SetDungeonMusicOverrideEvent
 .public SetMessageLogPreprocessorArgsStringToName
 .public SetPortraitLayout
 .public SetPreprocessorArgsIdVal
-.public SetDungeonMusicOverrideEvent
 .public SubstitutePlaceholderStringTags
 .public TeleportFleeingOutlaw
 .public UnkMapRelatedFunc

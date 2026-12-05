@@ -1,6 +1,7 @@
 #pragma once
 .public _s32_div_f
 .public abs
+.public AbsoluteMoverSmashWall
 .public AddHeldItemToBag
 .public AddItemToBag
 .public AddItemToBagNoHeld
@@ -66,7 +67,6 @@
 .public ov29_022FFA94
 .public ov29_02300FCC
 .public ov29_02321164
-.public ov29_02337D68
 .public ov29_02348D3C
 .public ov29_02348ECC
 .public ov29_023491B8

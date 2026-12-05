@@ -11,9 +11,9 @@
 .public IsSecretFloor
 .public LogMessageByIdWithPopupCheckUser
 .public ov29_022DE608
-.public PlayWeatherEffects
 .public ov29_02338A4C
 .public ov29_02353562
+.public PlayWeatherEffects
 .public TryActivateArtificialWeatherAbilities
 .public TryActivateWeather
 .public TryWeatherFormChange

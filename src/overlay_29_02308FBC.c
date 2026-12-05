@@ -326,7 +326,7 @@ int ApplyDamageAndEffects(struct entity *attacker, struct entity *defender,
                     if (((struct monster *)defender->info)->reflect_class_status.reflect
                         == STATUS_REFLECT_METAL_BURST) {
                         unk1.field_0xd = 1;
-                        n = ov29_023380FC(defender, arr);
+                        n = GetSurroundingEnemies(defender, arr);
                         for (k = 0; k < n; k = (s16)(k + 1)) {
                             ApplyDamage(defender, arr[k], &unk1, 0, a5, (s16)a6, a8);
                         }
@@ -1252,7 +1252,7 @@ negation_checked:
                 if (SpawnDroppedItemWrapper(defender, &defender->pos,
                                             &mon1->held_item, 1)
                     && (mon1->held_item.flags & 0x80)) {
-                    ov29_0234969C(1);
+                    SetHiddenOutlawDefeatedMessage(1);
                 }
             } else {
                 RemoveHolderForItemInBag(&mon1->held_item);

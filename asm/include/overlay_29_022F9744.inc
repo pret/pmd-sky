@@ -44,6 +44,7 @@
 .public ov29_022E81F8
 .public ov29_022EA370
 .public ov29_02307DD0
+.public PlayMeByIdVeneer
 .public PointCameraToMonster
 .public ResetTypeChanges
 .public SECONDARY_TERRAIN_TYPES
@@ -51,7 +52,6 @@
 .public SetPreprocessorArgsIdVal
 .public SetPreprocessorArgsStringToName
 .public ShouldDisplayEntityWrapper
-.public PlayMeByIdVeneer
 .public sub_02050FF8
 .public sub_02052E2C
 .public sub_02056228

@@ -210,7 +210,7 @@ _022E18C4:
 	ldr r0, [sb, #0xb0]
 	ldr r2, [sp, #4]
 	ldr r3, [sp, #8]
-	bl ov29_022DD7D8
+	bl FillMonsterStatusIconInfo
 _022E18F0:
 	add r6, r6, #1
 	cmp r6, #0x14

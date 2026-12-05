@@ -4,6 +4,7 @@
 .public CreateDialogueBox
 .public DeleteWindow
 .public DrawTextInWindow
+.public FadeOutBgmVeneer
 .public GetNumItemsOnPage
 .public GetPageItemYOffset
 .public GetPageStart
@@ -15,6 +16,8 @@
 .public GetWindowRectangle
 .public InitPreprocessorArgs
 .public InitWindowInput
+.public IsBgmOverVeneer
+.public IsBgmPlaying
 .public IsDialogueBoxActive
 .public IsEmptyString
 .public IsMenuOptionActive
@@ -36,15 +39,12 @@
 .public PlayWindowInputSound
 .public PreprocessStringFromId
 .public ShowStringIdInDialogueBox
+.public StopBgmCommandVeneer
 .public sub_02003B5C
 .public sub_02003BAC
 .public sub_02003BC8
 .public sub_02006BFC
 .public sub_02006C8C
-.public IsBgmOverVeneer
-.public IsBgmPlaying
-.public StopBgmCommandVeneer
-.public FadeOutBgmVeneer
 .public sub_020263C8
 .public sub_020265A8
 .public sub_02027B1C

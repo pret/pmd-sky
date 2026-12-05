@@ -190,7 +190,9 @@
 .public NewRender3dTexture
 .public NewRender3dTiling
 .public PlanCopyTextureToTextureVram
+.public PlayMeByIdVeneer
 .public PlaySeById
+.public PlayTextRevealSound
 .public Render3dProcessQueue
 .public RENDER_3D
 .public RENDER_3D_FUNCTIONS_64
@@ -206,8 +208,6 @@
 .public sub_020063A0
 .public sub_020063D4
 .public sub_0200B768
-.public PlayMeByIdVeneer
-.public PlayTextRevealSound
 .public sub_020257FC
 .public sub_0204E530
 .public sub_0204F6F8

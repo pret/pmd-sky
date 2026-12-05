@@ -3311,8 +3311,8 @@ _022BFA14:
 _022BFA38: .word EFFECT_CONTROL_PTR
 	arm_func_end ov10_022BF9CC
 
-	arm_func_start ov10_022BFA3C
-ov10_022BFA3C: ; 0x022BFA3C
+	arm_func_start GetAttackAnimationId
+GetAttackAnimationId: ; 0x022BFA3C
 	stmdb sp!, {r4, r5, r6, lr}
 	mov r6, r0
 	mov r0, r1
@@ -3342,7 +3342,7 @@ _022BFA98:
 	blt _022BFA78
 	ldrb r0, [r4, #0x10]
 	ldmia sp!, {r4, r5, r6, pc}
-	arm_func_end ov10_022BFA3C
+	arm_func_end GetAttackAnimationId
 
 	arm_func_start ov10_022BFAA8
 ov10_022BFAA8: ; 0x022BFAA8

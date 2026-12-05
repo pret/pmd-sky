@@ -31,7 +31,7 @@ s16 ov29_0233804C(void)
     return chosen;
 }
 
-s32 ov29_023380FC(struct entity *entity, struct entity **targets)
+s32 GetSurroundingEnemies(struct entity *entity, struct entity **targets)
 {
     s16 i;
     bool8 is_not_team_member = FALSE;

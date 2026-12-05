@@ -3,8 +3,8 @@
 
 	.text
 
-	arm_func_start ov29_02337CCC
-ov29_02337CCC: ; 0x02337CCC
+	arm_func_start PrepareAbsoluteMoverSmash
+PrepareAbsoluteMoverSmash: ; 0x02337CCC
 	stmdb sp!, {r4, r5, r6, r7, r8, lr}
 	mov r6, r0
 	ldrsh r0, [r6]
@@ -47,10 +47,10 @@ _02337D34:
 _02337D60:
 	mov r0, r4
 	ldmia sp!, {r4, r5, r6, r7, r8, pc}
-	arm_func_end ov29_02337CCC
+	arm_func_end PrepareAbsoluteMoverSmash
 
-	arm_func_start ov29_02337D68
-ov29_02337D68: ; 0x02337D68
+	arm_func_start AbsoluteMoverSmashWall
+AbsoluteMoverSmashWall: ; 0x02337D68
 	stmdb sp!, {r3, r4, r5, r6, r7, lr}
 	mov r7, r0
 	ldrsh r0, [r7]
@@ -109,4 +109,4 @@ _02337E0C:
 	ldmia sp!, {r3, r4, r5, r6, r7, pc}
 	.align 2, 0
 _02337E28: .word DUNGEON_PTR
-	arm_func_end ov29_02337D68
+	arm_func_end AbsoluteMoverSmashWall

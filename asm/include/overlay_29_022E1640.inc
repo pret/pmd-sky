@@ -7,7 +7,7 @@
 .public DisplayTeamStatsSprite
 .public DUNGEON_PTR
 .public EntityIsValid__022E1A1C
+.public FillMonsterStatusIconInfo
 .public InitAnimationControlWithSet__0201C0CC
-.public ov29_022DD7D8
 .public ov29_0237C754
 .public ov29_0237C79C

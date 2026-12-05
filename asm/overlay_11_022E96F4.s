@@ -209,7 +209,7 @@ _022E99A8:
 	bl sub_0200B8D4
 	ldr r0, _022E99D4 ; =ov11_0238905C
 	ldrsh r0, [r0, #0x14]
-	bl ov11_022EA80C
+	bl RenderScreenFadeGroundMode
 	ldr r0, _022E99D8 ; =ov11_02389128
 	ldrsh r0, [r0, #0x14]
 	bl ov11_022EA8A0
@@ -260,7 +260,7 @@ _022E9A50:
 	bl sub_0200B8D4
 	ldr r0, _022E9A70 ; =ov11_02389018
 	ldrsh r0, [r0, #0x14]
-	bl ov11_022EA80C
+	bl RenderScreenFadeGroundMode
 	ldmia sp!, {r3, pc}
 	.align 2, 0
 _022E9A6C: .word ov11_02388FC0

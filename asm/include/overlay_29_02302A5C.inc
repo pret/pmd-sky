@@ -16,6 +16,8 @@
 .public EndTwoTurnMove
 .public EntityIsValid__02302A38
 .public EntityIsValid__023047B8
+.public FillMonsterStatusIconInfo
+.public FillMonsterStatusIconInfoPosFields
 .public FillOamAttributeInfo
 .public FillPixelOffsetArrayFromSprite
 .public FormatMoveString
@@ -46,13 +48,10 @@
 .public ModifyOffensiveStat
 .public NeedsItemToSpawn
 .public OBJ_GRAPHICS_CONTROLS_PTR
-.public ov29_022DD7D8
-.public ov29_022DDB98
 .public ov29_022E273C
 .public ov29_022E3570
 .public ov29_022E6724
 .public ov29_022EA370
-.public PlayDungeonOpenSound
 .public ov29_022EBCE8
 .public ov29_022ECB38
 .public ov29_02304830
@@ -71,6 +70,7 @@
 .public ov29_0237C9C5
 .public ov29_0237C9C8
 .public ov29_0237C9C9
+.public PlayDungeonOpenSound
 .public PlayLevelUpSound
 .public PlaySeByIdIfShouldDisplayEntity
 .public Rand16Bit

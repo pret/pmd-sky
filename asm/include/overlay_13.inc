@@ -12,6 +12,7 @@
 .public CreateTextBox
 .public Debug_GetDebugFlag
 .public DrawPersonalityTestDebug
+.public FadeOutBgmVeneer
 .public FemaleToMaleForm
 .public GetAdvancedMenuCurrentOption
 .public GetAdvancedMenuResult
@@ -39,6 +40,7 @@
 .public ov11_02303D80
 .public ov11_0230D71C
 .public PERSONALITY_TEST_PTR
+.public PlaySeByIdVolumeVeneer
 .public PORTRAIT_ATTRIBUTES
 .public QUIZ_ANSWER_POINTS
 .public QUIZ_ANSWER_STRINGS
@@ -68,12 +70,10 @@
 .public STARTERS_PARTNER_IDS
 .public STARTERS_STRINGS
 .public STARTERS_TYPE_INCOMPATIBILITY_TABLE
+.public StopSeCommandVeneer
 .public StrcpyName
 .public StrcpySimple
 .public StrncpySimpleNoPadSafe
-.public FadeOutBgmVeneer
-.public PlaySeByIdVolumeVeneer
-.public StopSeCommandVeneer
 .public sub_02025304_JP
 .public sub_02027B1C
 .public sub_0202836C

@@ -326,7 +326,7 @@ _022FF378:
 	cmp r0, #0
 	bne _022FF388
 	add r0, r6, #4
-	bl ov29_02337CCC
+	bl PrepareAbsoluteMoverSmash
 _022FF388:
 	ldrb r0, [r5, #7]
 	mov r4, #1
@@ -963,7 +963,7 @@ _022FE94C:
 	cmp r0, #0
 	bne _022FE95C
 	add r0, sb, #4
-	bl ov29_02337CCC
+	bl PrepareAbsoluteMoverSmash
 _022FE95C:
 	ldrb r0, [r6, #7]
 	mov r4, #1

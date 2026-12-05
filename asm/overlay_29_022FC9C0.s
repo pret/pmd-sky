@@ -1043,7 +1043,7 @@ ov29_022FD7A0: ; 0x022FD7A0
 	ldr r5, [r7, #0xb4]
 	mov r8, r0
 	ldr r0, [r5, #0xb0]
-	bl ov29_022DDB68
+	bl ClearMonsterStatusIconInfo
 	ldrb r0, [r5, #6]
 	cmp r0, #0
 	beq _022FD864

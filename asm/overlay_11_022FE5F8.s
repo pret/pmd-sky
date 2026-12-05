@@ -3341,7 +3341,7 @@ _023010C8: ; jump table
 	b _0230111C ; case 6
 	b _0230111C ; case 7
 _023010E8:
-	bl ov11_02304AE0
+	bl InitBagMenu
 	mov r0, #4
 	ldmia sp!, {r3, pc}
 _023010F4:
@@ -7809,15 +7809,15 @@ IsBagNotEmpty: ; 0x02304AC4
 	ldmia sp!, {r3, pc}
 	arm_func_end IsBagNotEmpty
 
-	arm_func_start ov11_02304AE0
-ov11_02304AE0: ; 0x02304AE0
+	arm_func_start InitBagMenu
+InitBagMenu: ; 0x02304AE0
 	ldr ip, _02304AEC ; =InitMenu
 	ldr r0, _02304AF0 ; =ov11_02322B6C
 	bx ip
 	.align 2, 0
 _02304AEC: .word InitMenu
 _02304AF0: .word ov11_02322B6C
-	arm_func_end ov11_02304AE0
+	arm_func_end InitBagMenu
 
 	arm_func_start ov11_02304AF4
 ov11_02304AF4: ; 0x02304AF4

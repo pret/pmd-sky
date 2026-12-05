@@ -11,6 +11,7 @@
 .public Debug_Print
 .public Debug_Print0
 .public DecrementEggHatchTimer
+.public FadeOutAllAudio
 .public FreeMissionRewardStructMain
 .public G3X_Reset
 .public GenerateCroagunkItems
@@ -32,6 +33,7 @@
 .public GroupOamAttributesBothScreens
 .public HandleMenus
 .public HandleUnlocks
+.public InitAudioCooldowns
 .public InitPartnerFollowDataAndLiveActorList
 .public InitPortraitParams
 .public InitPortraitParamsWithMonsterId
@@ -161,9 +163,6 @@
 .public sub_02006C8C
 .public sub_02006E14
 .public sub_02008F84
-.public InitAudioCooldowns
-.public UpdateAudioCooldowns
-.public FadeOutAllAudio
 .public sub_0201BE28
 .public sub_0201BE84
 .public sub_0201BF4C
@@ -207,6 +206,7 @@
 .public Sys_IsMailboxPending
 .public Sys_WaitForVBlank
 .public Task_AbortSync
+.public UpdateAudioCooldowns
 .public UpdateRecycleShop
 .public WasMissionCompletedToday
 .public ZeroInitScriptVariable

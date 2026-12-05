@@ -245,6 +245,7 @@
 .public ov11_0238A080
 .public ov11_0238A084
 .public ov11_0238A088
+.public PlayMeByIdVeneer
 .public PlayUiSound
 .public PopInventoryMenuField0x1A3
 .public PreprocessString
@@ -279,7 +280,6 @@
 .public StrncpySimpleNoPadSafe
 .public sub_02008BA8
 .public sub_0200CF6C
-.public PlayMeByIdVeneer
 .public sub_02025304_JP
 .public sub_020265A8
 .public sub_02027B1C

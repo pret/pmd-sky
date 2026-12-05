@@ -4,9 +4,6 @@
 .public GetLeaderMonster
 .public LogMessageByIdWithPopupCheckUserTarget
 .public MoveMonsterToPos
-.public StringFromId
-.public SubstitutePlaceholderStringTags
-.public UpdateEntityPixelPos
 .public ov29_022E555C
 .public ov29_02321260
 .public ov29_02352030
@@ -15,4 +12,7 @@
 .public ov29_0237C91C
 .public ov29_0237C91E
 .public strcmp
+.public StringFromId
 .public sub_0200D208
+.public SubstitutePlaceholderStringTags
+.public UpdateEntityPixelPos

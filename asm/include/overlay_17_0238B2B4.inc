@@ -20,9 +20,9 @@
 .public ov17_0238B278
 .public ov17_0238B290
 .public OVERLAY17_UNKNOWN_POINTER__NA_238BE00
+.public PlayMeByIdVeneer
 .public PlayUiSound
 .public PrintIqSkillsMenu
-.public PlayMeByIdVeneer
 .public sub_020307EC
 .public sub_0203A51C
 .public sub_0203A5A8

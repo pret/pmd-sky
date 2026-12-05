@@ -9,6 +9,7 @@
 .public CART_REMOVED_IMG_DATA
 .public DC_FlushRange
 .public DecompressAtFromMemoryPointer
+.public GetAudioMemArena
 .public GetLanguage
 .public GX_DisableBankForBG
 .public GX_DisableBankForBGExtPltt
@@ -35,5 +36,4 @@
 .public sub_02005E10
 .public sub_0200A2CC
 .public sub_0200A2F4
-.public GetAudioMemArena
 .public UnloadFile

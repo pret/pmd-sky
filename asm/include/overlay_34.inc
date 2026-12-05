@@ -6,6 +6,7 @@
 .public GroupOamAttributesBothScreens
 .public HandleFadesVeneer
 .public HandleMenus
+.public InitAudioCooldowns
 .public ov34_022DCB64
 .public ov34_022DCB98
 .public ov34_022DCBCC
@@ -17,6 +18,7 @@
 .public ov34_022DD0C0
 .public ov34_022DD104
 .public OVERLAY34_UNKNOWN_POINTER__NA_22DD080
+.public StopBgmCommandVeneer
 .public sub_02002878
 .public sub_0200383C
 .public sub_020038E8
@@ -32,9 +34,6 @@
 .public sub_0200BB60
 .public sub_0200BB74
 .public sub_0200BD14
-.public InitAudioCooldowns
-.public UpdateAudioCooldowns
-.public StopBgmCommandVeneer
 .public sub_0201BE28
 .public sub_0201BE84
 .public sub_0201BF4C
@@ -60,3 +59,4 @@
 .public Sys_IsMailboxPending
 .public Sys_WaitForVBlank
 .public Task_AbortSync
+.public UpdateAudioCooldowns

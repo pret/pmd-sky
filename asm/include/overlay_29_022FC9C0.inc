@@ -3,6 +3,7 @@
 .public CalcSpeedStageWrapper
 .public CASTFORM_WEATHER_ATTRIBUTE_TABLE
 .public ChangeMonsterAnimationToIdle
+.public ClearMonsterStatusIconInfo
 .public CountActiveMonsters
 .public CreateEnemyEntity
 .public DIRECTIONS_XY
@@ -69,7 +70,6 @@
 .public ov10_022C4858
 .public ov10_022C489C
 .public ov29_022DDA54
-.public ov29_022DDB68
 .public ov29_022DEA10
 .public ov29_022E1AAC
 .public ov29_022E1AD4

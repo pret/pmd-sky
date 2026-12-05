@@ -9,6 +9,7 @@
 .public EntityIsValid__02321438
 .public EntityIsValid__02325620
 .public GetApparentWeather
+.public GetAttackAnimationId
 .public GetDamageSource
 .public GetMoveAnimation
 .public GetMoveAnimationId
@@ -23,7 +24,6 @@
 .public ov10_022BF01C
 .public ov10_022BF0F4
 .public ov10_022BF1FC
-.public ov10_022BFA3C
 .public ov10_022BFAA8
 .public ov10_022BFD58
 .public ov10_022BFD8C

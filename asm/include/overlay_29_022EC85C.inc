@@ -6,14 +6,14 @@
 .public DUNGEON_PTR
 .public GetForcedLossReason
 .public GetLeader
+.public GetMusicPlaying
 .public HandleFaint
 .public IsFloorOver
 .public LogMessageByIdWithPopupCheckUser
 .public ov10_022C6320
-.public PlayFloorTimeoutEffects
-.public GetMusicPlaying
 .public ov29_022F2FE4
 .public ov29_02352380
 .public ov29_02352390
 .public ov29_02353598
+.public PlayFloorTimeoutEffects
 .public TryPointCameraToMonster

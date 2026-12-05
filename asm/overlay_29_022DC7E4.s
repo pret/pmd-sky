@@ -4,8 +4,8 @@
 	.text
 
 ; https://decomp.me/scratch/qiwjF
-	arm_func_start ov29_022DC7E4
-ov29_022DC7E4: ; 0x022DC7E4
+	arm_func_start GetStatusIcon
+GetStatusIcon: ; 0x022DC7E4
 	stmdb sp!, {r3, lr}
 	mov lr, #0
 	mov r3, lr
@@ -23,10 +23,10 @@ _022DC80C:
 	bne _022DC7F8
 	mov r0, lr
 	ldmia sp!, {r3, pc}
-	arm_func_end ov29_022DC7E4
+	arm_func_end GetStatusIcon
 
-	arm_func_start ov29_022DC820
-ov29_022DC820: ; 0x022DC820
+	arm_func_start DisplayStatusIcon
+DisplayStatusIcon: ; 0x022DC820
 	stmdb sp!, {r4, r5, r6, r7, r8, sb, sl, fp, lr}
 	sub sp, sp, #0x3c
 	mov r8, r1
@@ -136,8 +136,8 @@ _022DC9A4:
 	cmp r1, #0
 	cmpeq r0, #0
 	beq _022DCA0C
-	bl ov29_022DC7E4
-	ldr r1, _022DD08C ; =ov29_02353518
+	bl GetStatusIcon
+	ldr r1, _022DD08C ; =STATUS_ICON_CONTROL_PTR
 	mov r0, r0, lsl #0x10
 	ldr r2, [r1]
 	mov r1, r0, asr #0x10
@@ -154,7 +154,7 @@ _022DC9A4:
 	add r3, r0, r8, lsl #2
 	str r6, [sp, #8]
 	ldrsh r0, [sb, #8]
-	bl ov29_022DD0A4
+	bl DisplayBottomScreenStatusIcon
 _022DCA0C:
 	ldrb r0, [sb, #0x44]
 	cmp r0, #0
@@ -164,13 +164,13 @@ _022DCA0C:
 	cmpeq r0, #0
 	mov r6, #0
 	beq _022DD084
-	bl ov29_022DC7E4
+	bl GetStatusIcon
 	mov r0, r0, lsl #0x10
 	cmp r5, #0
 	mov r7, r0, asr #0x10
 	movne r6, #1
 	bne _022DCB24
-	ldr r0, _022DD090 ; =ov29_02350F8C
+	ldr r0, _022DD090 ; =STATUS_ICON_INFO_TABLE
 	ldr r0, [r0, r7, lsl #3]
 	cmp r0, #0x10
 	addls pc, pc, r0, lsl #2
@@ -194,7 +194,7 @@ _022DCA58: ; jump table
 	b _022DCB04 ; case 15
 	b _022DCB04 ; case 16
 _022DCA9C:
-	ldr r0, _022DD08C ; =ov29_02353518
+	ldr r0, _022DD08C ; =STATUS_ICON_CONTROL_PTR
 	ldr r0, [r0]
 	ldr r0, [r0]
 	mov r1, r0, lsr #0x1f
@@ -203,7 +203,7 @@ _022DCA9C:
 	moveq r6, #1
 	b _022DCB24
 _022DCABC:
-	ldr r0, _022DD08C ; =ov29_02353518
+	ldr r0, _022DD08C ; =STATUS_ICON_CONTROL_PTR
 	ldr r0, [r0]
 	ldr r0, [r0]
 	mov r1, r0, lsr #0x1f
@@ -213,7 +213,7 @@ _022DCABC:
 	moveq r6, #1
 	b _022DCB24
 _022DCAE0:
-	ldr r0, _022DD08C ; =ov29_02353518
+	ldr r0, _022DD08C ; =STATUS_ICON_CONTROL_PTR
 	ldr r0, [r0]
 	ldr r0, [r0]
 	mov r1, r0, lsr #0x1f
@@ -223,7 +223,7 @@ _022DCAE0:
 	moveq r6, #1
 	b _022DCB24
 _022DCB04:
-	ldr r0, _022DD08C ; =ov29_02353518
+	ldr r0, _022DD08C ; =STATUS_ICON_CONTROL_PTR
 	ldr r0, [r0]
 	ldr r0, [r0]
 	mov r1, r0, lsr #0x1f
@@ -235,9 +235,9 @@ _022DCB24:
 	cmp r6, #0
 	beq _022DCC3C
 	ldmia r4, {r0, r1}
-	bl ov29_022DC7E4
-	ldr r2, _022DD090 ; =ov29_02350F8C
-	ldr r1, _022DD08C ; =ov29_02353518
+	bl GetStatusIcon
+	ldr r2, _022DD090 ; =STATUS_ICON_INFO_TABLE
+	ldr r1, _022DD08C ; =STATUS_ICON_CONTROL_PTR
 	ldr r2, [r2, r7, lsl #3]
 	ldr r3, [r1]
 	mov r1, #0xc
@@ -303,8 +303,8 @@ _022DCB24:
 	add r0, r0, #0x70
 	bl LoadObjPalette
 _022DCC3C:
-	ldr r6, _022DD08C ; =ov29_02353518
-	ldr r2, _022DD090 ; =ov29_02350F8C
+	ldr r6, _022DD08C ; =STATUS_ICON_CONTROL_PTR
+	ldr r2, _022DD090 ; =STATUS_ICON_INFO_TABLE
 	ldr r1, [r6]
 	ldr r3, [r2, r7, lsl #3]
 	ldr r1, [r1, #0x6f4]
@@ -531,7 +531,7 @@ _022DCF50:
 	mov r1, r1, lsl #0x10
 	mov r4, r1, asr #0x10
 _022DCFAC:
-	ldr r3, _022DD08C ; =ov29_02353518
+	ldr r3, _022DD08C ; =STATUS_ICON_CONTROL_PTR
 	mov r1, #0x400
 	ldrh r6, [r3, #0x10]
 	rsb r1, r1, #0
@@ -581,7 +581,7 @@ _022DCFAC:
 	strh r0, [r3, #0xe]
 _022DD06C:
 	ldr r0, _022DD098 ; =OBJ_GRAPHICS_CONTROLS_PTR
-	ldr r1, _022DD0A0 ; =ov29_02353524
+	ldr r1, _022DD0A0 ; =TOP_SCREEN_STATUS_ICON_OAM_OBJ
 	ldr r0, [r0]
 	mov r2, #1
 	add r0, r0, #0x70
@@ -590,20 +590,20 @@ _022DD084:
 	add sp, sp, #0x3c
 	ldmia sp!, {r4, r5, r6, r7, r8, sb, sl, fp, pc}
 	.align 2, 0
-_022DD08C: .word ov29_02353518
-_022DD090: .word ov29_02350F8C
+_022DD08C: .word STATUS_ICON_CONTROL_PTR
+_022DD090: .word STATUS_ICON_INFO_TABLE
 _022DD094: .word ov29_02350F90
 _022DD098: .word OBJ_GRAPHICS_CONTROLS_PTR
 _022DD09C: .word 0xFFFF000F
-_022DD0A0: .word ov29_02353524
-	arm_func_end ov29_022DC820
+_022DD0A0: .word TOP_SCREEN_STATUS_ICON_OAM_OBJ
+	arm_func_end DisplayStatusIcon
 
-	arm_func_start ov29_022DD0A4
-ov29_022DD0A4: ; 0x022DD0A4
+	arm_func_start DisplayBottomScreenStatusIcon
+DisplayBottomScreenStatusIcon: ; 0x022DD0A4
 	stmdb sp!, {r3, r4, r5, r6, r7, r8, sb, sl, fp, lr}
 	sub sp, sp, #8
-	ldr sb, _022DD500 ; =ov29_02350F8C
-	ldr r6, _022DD504 ; =ov29_02353518
+	ldr sb, _022DD500 ; =STATUS_ICON_INFO_TABLE
+	ldr r6, _022DD504 ; =STATUS_ICON_CONTROL_PTR
 	ldr r0, [sb, r1, lsl #3]
 	mov lr, #0xc
 	ldr r4, [r6]
@@ -849,7 +849,7 @@ _022DD400:
 	orr r0, r0, r4, lsr #16
 	strh r0, [r6, #0xa]
 _022DD468:
-	ldr r3, _022DD504 ; =ov29_02353518
+	ldr r3, _022DD504 ; =STATUS_ICON_CONTROL_PTR
 	mov r0, #0x400
 	ldrh r5, [r3, #8]
 	rsb r0, r0, #0
@@ -869,7 +869,7 @@ _022DD468:
 	orr r0, r1, r0, lsr #16
 	strh r0, [r3, #8]
 	ldrh r0, [r3, #6]
-	ldr r1, _022DD510 ; =ov29_0235351C
+	ldr r1, _022DD510 ; =BOTTOM_SCREEN_STATUS_ICON_OAM_OBJ
 	biceq r0, r0, #0x3e00
 	streqh r0, [r3, #6]
 	ldreqh r0, [r3, #6]
@@ -889,19 +889,19 @@ _022DD4F8:
 	add sp, sp, #8
 	ldmia sp!, {r3, r4, r5, r6, r7, r8, sb, sl, fp, pc}
 	.align 2, 0
-_022DD500: .word ov29_02350F8C
-_022DD504: .word ov29_02353518
+_022DD500: .word STATUS_ICON_INFO_TABLE
+_022DD504: .word STATUS_ICON_CONTROL_PTR
 _022DD508: .word 0x000001FF
 _022DD50C: .word 0xFFFF000F
-_022DD510: .word ov29_0235351C
+_022DD510: .word BOTTOM_SCREEN_STATUS_ICON_OAM_OBJ
 _022DD514: .word OBJ_GRAPHICS_CONTROLS_PTR
-	arm_func_end ov29_022DD0A4
+	arm_func_end DisplayBottomScreenStatusIcon
 
-	arm_func_start ov29_022DD518
-ov29_022DD518: ; 0x022DD518
+	arm_func_start AnimateStatusIconType
+AnimateStatusIconType: ; 0x022DD518
 	stmdb sp!, {r4, r5, r6, lr}
 	sub sp, sp, #8
-	ldr r2, _022DD5AC ; =ov29_02353518
+	ldr r2, _022DD5AC ; =STATUS_ICON_CONTROL_PTR
 	mov r1, #0xc
 	ldr r3, [r2]
 	mul r2, r0, r1
@@ -937,19 +937,19 @@ ov29_022DD518: ; 0x022DD518
 	add sp, sp, #8
 	ldmia sp!, {r4, r5, r6, pc}
 	.align 2, 0
-_022DD5AC: .word ov29_02353518
+_022DD5AC: .word STATUS_ICON_CONTROL_PTR
 _022DD5B0: .word OBJ_GRAPHICS_CONTROLS_PTR
-	arm_func_end ov29_022DD518
+	arm_func_end AnimateStatusIconType
 
-	arm_func_start ov29_022DD5B4
-ov29_022DD5B4: ; 0x022DD5B4
+	arm_func_start LoadStatusIcons
+LoadStatusIcons: ; 0x022DD5B4
 	stmdb sp!, {r3, r4, r5, r6, r7, r8, sb, sl, fp, lr}
 	sub sp, sp, #0x18
-	ldr r2, _022DD758 ; =ov29_02353518
+	ldr r2, _022DD758 ; =STATUS_ICON_CONTROL_PTR
 	ldr r0, [r2]
 	cmp r0, #0
 	bne _022DD60C
-	ldr r0, _022DD75C ; =ov29_0236CEF0
+	ldr r0, _022DD75C ; =STATUS_ICON_CONTROL
 	ldr r1, _022DD760 ; =0x000006FC
 	str r0, [r2]
 	bl MemZero
@@ -959,14 +959,14 @@ ov29_022DD5B4: ; 0x022DD5B4
 	ldr r0, _022DD764 ; =ov29_0236D5EC
 	ldr r1, _022DD768 ; =ov29_0235109C
 	bl sub_02008BF4
-	ldr r0, _022DD758 ; =ov29_02353518
+	ldr r0, _022DD758 ; =STATUS_ICON_CONTROL_PTR
 	ldr r1, _022DD764 ; =ov29_0236D5EC
 	ldr r0, [r0]
 	add r0, r0, #0x2f4
 	add r0, r0, #0x400
 	bl HandleSir0Translation
 _022DD60C:
-	ldr r0, _022DD758 ; =ov29_02353518
+	ldr r0, _022DD758 ; =STATUS_ICON_CONTROL_PTR
 	mov r2, #1
 	ldr r1, [r0]
 	mov sb, #0
@@ -1002,73 +1002,73 @@ _022DD648:
 	blt _022DD648
 	mov r0, #1
 	mov r1, #0
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	mov r0, #2
 	mov r1, #0
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	mov r0, #3
 	mov r1, #0
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	mov r0, #4
 	mov r1, #0
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	mov r0, #5
 	mov r1, #0
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	mov r0, #6
 	mov r1, #0
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	mov r0, #7
 	mov r1, #0
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	mov r0, #8
 	mov r1, #0
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	mov r0, #9
 	mov r1, #0
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	mov r0, #0xa
 	mov r1, #0
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	mov r0, #0xb
 	mov r1, #0
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	mov r0, #0xc
 	mov r1, #0
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	mov r0, #0xd
 	mov r1, #0
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	mov r0, #0xe
 	mov r1, #0
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	mov r0, #0xf
 	mov r1, #0
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	mov r0, #0x10
 	mov r1, #0
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	add sp, sp, #0x18
 	ldmia sp!, {r3, r4, r5, r6, r7, r8, sb, sl, fp, pc}
 	.align 2, 0
-_022DD758: .word ov29_02353518
-_022DD75C: .word ov29_0236CEF0
+_022DD758: .word STATUS_ICON_CONTROL_PTR
+_022DD75C: .word STATUS_ICON_CONTROL
 _022DD760: .word 0x000006FC
 _022DD764: .word ov29_0236D5EC
 _022DD768: .word ov29_0235109C
 _022DD76C: .word OBJ_GRAPHICS_CONTROLS_PTR
-	arm_func_end ov29_022DD5B4
+	arm_func_end LoadStatusIcons
 
 	arm_func_start ov29_022DD770
 ov29_022DD770: ; 0x022DD770
 	stmdb sp!, {r3, lr}
-	ldr r0, _022DD7A8 ; =ov29_02353518
+	ldr r0, _022DD7A8 ; =STATUS_ICON_CONTROL_PTR
 	mov r1, #8
 	ldr r0, [r0]
 	add r0, r0, #0x2ec
 	add r0, r0, #0x400
 	bl MemZero
-	ldr r0, _022DD7A8 ; =ov29_02353518
+	ldr r0, _022DD7A8 ; =STATUS_ICON_CONTROL_PTR
 	mov r2, #0
 	ldr r1, [r0]
 	str r2, [r1, #0x6f4]
@@ -1076,36 +1076,36 @@ ov29_022DD770: ; 0x022DD770
 	str r2, [r0, #0x6f8]
 	ldmia sp!, {r3, pc}
 	.align 2, 0
-_022DD7A8: .word ov29_02353518
+_022DD7A8: .word STATUS_ICON_CONTROL_PTR
 	arm_func_end ov29_022DD770
 
 	arm_func_start ov29_022DD7AC
 ov29_022DD7AC: ; 0x022DD7AC
 	stmdb sp!, {r3, lr}
-	ldr r0, _022DD7D4 ; =ov29_02353518
+	ldr r0, _022DD7D4 ; =STATUS_ICON_CONTROL_PTR
 	ldr r0, [r0]
 	cmp r0, #0
 	ldmeqia sp!, {r3, pc}
 	bl ov29_022DD770
-	ldr r0, _022DD7D4 ; =ov29_02353518
+	ldr r0, _022DD7D4 ; =STATUS_ICON_CONTROL_PTR
 	mov r1, #0
 	str r1, [r0]
 	ldmia sp!, {r3, pc}
 	.align 2, 0
-_022DD7D4: .word ov29_02353518
+_022DD7D4: .word STATUS_ICON_CONTROL_PTR
 	arm_func_end ov29_022DD7AC
 
-	arm_func_start ov29_022DD7D8
-ov29_022DD7D8: ; 0x022DD7D8
+	arm_func_start FillMonsterStatusIconInfo
+FillMonsterStatusIconInfo: ; 0x022DD7D8
 	stmdb sp!, {r4, r5, r6, lr}
-	ldr ip, _022DD824 ; =ov29_02353518
+	ldr ip, _022DD824 ; =STATUS_ICON_CONTROL_PTR
 	mov r6, r1
 	ldr r1, [ip]
 	mov r5, r2
 	mov r4, r3
 	cmp r1, #0
 	ldmeqia sp!, {r4, r5, r6, pc}
-	bl ov29_022DC78C
+	bl GetMonsterStatusIconInfo
 	cmp r0, #0
 	ldmeqia sp!, {r4, r5, r6, pc}
 	strh r6, [r0, #8]
@@ -1117,30 +1117,30 @@ ov29_022DD7D8: ; 0x022DD7D8
 	strb r1, [r0, #0x44]
 	ldmia sp!, {r4, r5, r6, pc}
 	.align 2, 0
-_022DD824: .word ov29_02353518
-	arm_func_end ov29_022DD7D8
+_022DD824: .word STATUS_ICON_CONTROL_PTR
+	arm_func_end FillMonsterStatusIconInfo
 
 	arm_func_start ov29_022DD828
 ov29_022DD828: ; 0x022DD828
-	ldr r1, _022DD838 ; =ov29_02353518
+	ldr r1, _022DD838 ; =STATUS_ICON_CONTROL_PTR
 	ldr r1, [r1]
 	strb r0, [r1, #0x6e8]
 	bx lr
 	.align 2, 0
-_022DD838: .word ov29_02353518
+_022DD838: .word STATUS_ICON_CONTROL_PTR
 	arm_func_end ov29_022DD828
 
 	arm_func_start ov29_022DD83C
 ov29_022DD83C: ; 0x022DD83C
 	stmdb sp!, {r4, r5, r6, lr}
-	ldr r1, _022DD8B0 ; =ov29_02353518
+	ldr r1, _022DD8B0 ; =STATUS_ICON_CONTROL_PTR
 	ldr r4, [sp, #0x14]
 	ldr r1, [r1]
 	mov r6, r2
 	mov r5, r3
 	cmp r1, #0
 	ldmeqia sp!, {r4, r5, r6, pc}
-	bl ov29_022DC78C
+	bl GetMonsterStatusIconInfo
 	cmp r0, #0
 	ldmeqia sp!, {r4, r5, r6, pc}
 	mov r1, r6, lsl #0x10
@@ -1162,13 +1162,13 @@ ov29_022DD83C: ; 0x022DD83C
 	strh r1, [r0, #0x28]
 	ldmia sp!, {r4, r5, r6, pc}
 	.align 2, 0
-_022DD8B0: .word ov29_02353518
+_022DD8B0: .word STATUS_ICON_CONTROL_PTR
 	arm_func_end ov29_022DD83C
 
-	arm_func_start ov29_022DD8B4
-ov29_022DD8B4: ; 0x022DD8B4
+	arm_func_start AnimateAndDisplayStatusIcons
+AnimateAndDisplayStatusIcons: ; 0x022DD8B4
 	stmdb sp!, {r3, r4, r5, r6, r7, r8, sb, sl, fp, lr}
-	ldr r1, _022DDA50 ; =ov29_02353518
+	ldr r1, _022DDA50 ; =STATUS_ICON_CONTROL_PTR
 	mov r4, r0
 	ldr r0, [r1]
 	cmp r0, #0
@@ -1188,61 +1188,61 @@ _022DD8E8: ; jump table
 _022DD8F8:
 	mov r0, #1
 	mov r1, r0
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	mov r0, #2
 	mov r1, #1
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	mov r0, #3
 	mov r1, #1
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	mov r0, #4
 	mov r1, #1
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	b _022DD9C4
 _022DD92C:
 	mov r0, #5
 	mov r1, #1
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	mov r0, #6
 	mov r1, #1
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	mov r0, #7
 	mov r1, #1
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	mov r0, #8
 	mov r1, #1
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	b _022DD9C4
 _022DD960:
 	mov r0, #9
 	mov r1, #1
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	mov r0, #0xa
 	mov r1, #1
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	mov r0, #0xb
 	mov r1, #1
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	mov r0, #0xc
 	mov r1, #1
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	b _022DD9C4
 _022DD994:
 	mov r0, #0xd
 	mov r1, #1
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	mov r0, #0xe
 	mov r1, #1
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	mov r0, #0xf
 	mov r1, #1
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 	mov r0, #0x10
 	mov r1, #1
-	bl ov29_022DD518
+	bl AnimateStatusIconType
 _022DD9C4:
 	mov sb, #0
-	ldr r6, _022DDA50 ; =ov29_02353518
+	ldr r6, _022DDA50 ; =STATUS_ICON_CONTROL_PTR
 	mov r8, sb
 	mov fp, #1
 	mov r7, sb
@@ -1259,17 +1259,17 @@ _022DD9DC:
 	mov r0, sl
 	mov r1, r8
 	mov r2, r4
-	bl ov29_022DC820
+	bl DisplayStatusIcon
 	mov r0, sl
 	mov r1, fp
 	mov r2, r4
-	bl ov29_022DC820
+	bl DisplayStatusIcon
 	strb r7, [sl, #0x44]
 _022DDA20:
 	add sb, sb, #1
 	cmp sb, #0x16
 	blt _022DD9DC
-	ldr r0, _022DDA50 ; =ov29_02353518
+	ldr r0, _022DDA50 ; =STATUS_ICON_CONTROL_PTR
 	mov r2, #0
 	ldr r1, [r0]
 	str r2, [r1, #0x6e4]
@@ -1279,13 +1279,13 @@ _022DDA20:
 	str r0, [r1]
 	ldmia sp!, {r3, r4, r5, r6, r7, r8, sb, sl, fp, pc}
 	.align 2, 0
-_022DDA50: .word ov29_02353518
-	arm_func_end ov29_022DD8B4
+_022DDA50: .word STATUS_ICON_CONTROL_PTR
+	arm_func_end AnimateAndDisplayStatusIcons
 
 	arm_func_start ov29_022DDA54
 ov29_022DDA54: ; 0x022DDA54
 	stmdb sp!, {r3, r4, r5, r6, r7, lr}
-	ldr r4, _022DDB60 ; =ov29_02353518
+	ldr r4, _022DDB60 ; =STATUS_ICON_CONTROL_PTR
 	mov r7, r0
 	ldr ip, [r4]
 	mov r6, r1
@@ -1293,10 +1293,10 @@ ov29_022DDA54: ; 0x022DDA54
 	mov r4, r3
 	cmp ip, #0
 	ldmeqia sp!, {r3, r4, r5, r6, r7, pc}
-	bl ov29_022DC78C
+	bl GetMonsterStatusIconInfo
 	cmp r0, #0
 	ldmneia sp!, {r3, r4, r5, r6, r7, pc}
-	ldr r0, _022DDB60 ; =ov29_02353518
+	ldr r0, _022DDB60 ; =STATUS_ICON_CONTROL_PTR
 	mov r3, #0
 	ldr ip, [r0]
 	mov r0, #0x50
@@ -1355,38 +1355,38 @@ _022DDAC4:
 	str r0, [r1, #0x40]
 	ldmia sp!, {r3, r4, r5, r6, r7, pc}
 	.align 2, 0
-_022DDB60: .word ov29_02353518
+_022DDB60: .word STATUS_ICON_CONTROL_PTR
 _022DDB64: .word ov29_02350F88
 	arm_func_end ov29_022DDA54
 
-	arm_func_start ov29_022DDB68
-ov29_022DDB68: ; 0x022DDB68
+	arm_func_start ClearMonsterStatusIconInfo
+ClearMonsterStatusIconInfo: ; 0x022DDB68
 	stmdb sp!, {r3, lr}
-	ldr r1, _022DDB94 ; =ov29_02353518
+	ldr r1, _022DDB94 ; =STATUS_ICON_CONTROL_PTR
 	ldr r1, [r1]
 	cmp r1, #0
 	ldmeqia sp!, {r3, pc}
-	bl ov29_022DC78C
+	bl GetMonsterStatusIconInfo
 	cmp r0, #0
 	ldmeqia sp!, {r3, pc}
 	mov r1, #0x50
 	bl MemZero
 	ldmia sp!, {r3, pc}
 	.align 2, 0
-_022DDB94: .word ov29_02353518
-	arm_func_end ov29_022DDB68
+_022DDB94: .word STATUS_ICON_CONTROL_PTR
+	arm_func_end ClearMonsterStatusIconInfo
 
-	arm_func_start ov29_022DDB98
-ov29_022DDB98: ; 0x022DDB98
+	arm_func_start FillMonsterStatusIconInfoPosFields
+FillMonsterStatusIconInfoPosFields: ; 0x022DDB98
 	stmdb sp!, {r4, r5, r6, lr}
-	ldr r4, _022DDBFC ; =ov29_02353518
+	ldr r4, _022DDBFC ; =STATUS_ICON_CONTROL_PTR
 	mov r6, r1
 	ldr r1, [r4]
 	mov r4, r2
 	mov r5, r3
 	cmp r1, #0
 	ldmeqia sp!, {r4, r5, r6, pc}
-	bl ov29_022DC78C
+	bl GetMonsterStatusIconInfo
 	cmp r0, #0
 	ldmeqia sp!, {r4, r5, r6, pc}
 	ldrh r1, [r6]
@@ -1404,8 +1404,8 @@ ov29_022DDB98: ; 0x022DDB98
 	strh r1, [r0, #0x20]
 	ldmia sp!, {r4, r5, r6, pc}
 	.align 2, 0
-_022DDBFC: .word ov29_02353518
-	arm_func_end ov29_022DDB98
+_022DDBFC: .word STATUS_ICON_CONTROL_PTR
+	arm_func_end FillMonsterStatusIconInfoPosFields
 
 	arm_func_start ov29_022DDC00
 ov29_022DDC00: ; 0x022DDC00

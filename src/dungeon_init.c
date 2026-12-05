@@ -10,7 +10,7 @@
 extern s8 _022AB4F8;
 extern u8 _022AB510;
 extern u32 _022AB5A8;
-extern struct dungeon_init PENDING_DUNGEON_ID;
+extern struct dungeon_init DUNGEON_INIT_MAIN;
 extern u8* GUEST_MONSTER_BANETTE;
 extern u8* GUEST_MONSTER_SKORUPI;
 extern u8* GUEST_MONSTER_BIDOOF;
@@ -40,29 +40,29 @@ void sub_0204E974(s8 arg0) {
     struct unk* unk0;
 
     unk0 = sub_0205B77C();
-    PENDING_DUNGEON_ID.dungeon_objective = 2;
-    PENDING_DUNGEON_ID.field_0xE = -1;
+    DUNGEON_INIT_MAIN.dungeon_objective = 2;
+    DUNGEON_INIT_MAIN.field_0xE = -1;
     // Dungeon index 0xD6 maps to dungeon ID 0 in DUNGEON_SWAP_ID_TABLE
-    PENDING_DUNGEON_ID.dungeon_idx = 0xD6;
-    PENDING_DUNGEON_ID.field_0x12 = arg0;
+    DUNGEON_INIT_MAIN.dungeon_idx = 0xD6;
+    DUNGEON_INIT_MAIN.field_0x12 = arg0;
     sub_0205BB7C(&_022AB510, arg0);
     sub_0205BD14(&_022AB5A8, arg0);
-    PENDING_DUNGEON_ID.has_guest_pokemon = FALSE;
-    PENDING_DUNGEON_ID.send_help_item = FALSE;
-    PENDING_DUNGEON_ID.field_0x4 = 0;
-    PENDING_DUNGEON_ID.show_rescues_left = FALSE;
-    PENDING_DUNGEON_ID.nonstory_flag = GetResolvedPerformanceProgressFlag(PERFORMANCE_PROGRESS_FLAG_LEADER_SWITCH_ENABLED);
-    PENDING_DUNGEON_ID.recruiting_enabled = FALSE;
-    PENDING_DUNGEON_ID.show_potential_recruits = GetResolvedPerformanceProgressFlag(PERFORMANCE_PROGRESS_FLAG_EVOLUTION_ENABLED);
-    PENDING_DUNGEON_ID.show_team_name = GetResolvedPerformanceProgressFlag(PERFORMANCE_PROGRESS_FLAG_SHOW_TEAM_NAME);
-    PENDING_DUNGEON_ID.send_home_disabled = FALSE;
-    PENDING_DUNGEON_ID.hidden_land_flag = FALSE;
-    PENDING_DUNGEON_ID.force_disable_recruiting = FALSE;
-    PENDING_DUNGEON_ID.skip_faint_animation_flag = FALSE;
+    DUNGEON_INIT_MAIN.has_guest_pokemon = FALSE;
+    DUNGEON_INIT_MAIN.send_help_item = FALSE;
+    DUNGEON_INIT_MAIN.field_0x4 = 0;
+    DUNGEON_INIT_MAIN.show_rescues_left = FALSE;
+    DUNGEON_INIT_MAIN.nonstory_flag = GetResolvedPerformanceProgressFlag(PERFORMANCE_PROGRESS_FLAG_LEADER_SWITCH_ENABLED);
+    DUNGEON_INIT_MAIN.recruiting_enabled = FALSE;
+    DUNGEON_INIT_MAIN.show_potential_recruits = GetResolvedPerformanceProgressFlag(PERFORMANCE_PROGRESS_FLAG_EVOLUTION_ENABLED);
+    DUNGEON_INIT_MAIN.show_team_name = GetResolvedPerformanceProgressFlag(PERFORMANCE_PROGRESS_FLAG_SHOW_TEAM_NAME);
+    DUNGEON_INIT_MAIN.send_home_disabled = FALSE;
+    DUNGEON_INIT_MAIN.hidden_land_flag = FALSE;
+    DUNGEON_INIT_MAIN.force_disable_recruiting = FALSE;
+    DUNGEON_INIT_MAIN.skip_faint_animation_flag = FALSE;
     // 0xDA is very close to the size of DUNGEON_SWAP_ID_TABLE, which has 0xDB entries
     if ((u32) (u8) (unk0->unk4 + 0xDA) <= 5) {
-        PENDING_DUNGEON_ID.nonstory_flag = FALSE;
-        PENDING_DUNGEON_ID.force_disable_recruiting = TRUE;
+        DUNGEON_INIT_MAIN.nonstory_flag = FALSE;
+        DUNGEON_INIT_MAIN.force_disable_recruiting = TRUE;
     }
     _022AB4F8 = 1;
 }
@@ -281,7 +281,7 @@ s32 IsNoLossPenaltyDungeon(s16 dungeon_id) {
 }
 
 void sub_0204F024(s32 value) {
-   PENDING_DUNGEON_ID.field_0xE = value;
+   DUNGEON_INIT_MAIN.field_0xE = value;
 }
 
 s8 sub_0204F034(void) {

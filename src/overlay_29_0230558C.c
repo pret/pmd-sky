@@ -31,7 +31,7 @@
 extern struct dungeon *DUNGEON_PTR[];
 extern const u16 ov29_02353318[];
 
-extern void ov29_02337D68(struct position *pos);
+extern void AbsoluteMoverSmashWall(struct position *pos);
 extern struct trap *GetTrapInfo(struct entity *entity);
 extern void TryTriggerTrap(struct entity *entity, struct position *pos, s32 a, s32 b);
 extern void TryTriggerMonsterHouse(struct entity *entity, bool8 a);
@@ -103,7 +103,7 @@ void CheckNonLeaderTile(struct entity *entity)
             item_active = HasHeldItem(entity, ITEM_MOBILE_SCARF);
 
         if (!item_active)
-            ov29_02337D68(&entity->pos);
+            AbsoluteMoverSmashWall(&entity->pos);
     }
 
     object = tile->object;

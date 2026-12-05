@@ -27,6 +27,6 @@ void ov29_022DC738(s32 a, s32 b);
 void ov29_022DC76C(void);
 void ov29_022DC778(void);
 void ov29_022DC77C(void);
-u8 * ov29_022DC78C(s32 id);
+u8 * GetMonsterStatusIconInfo(s32 id);
 
 #endif

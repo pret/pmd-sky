@@ -48,8 +48,6 @@
 .public ov10_022C4770
 .public ov10_022C4B18
 .public ov10_022C6C7A
-.public PlayPositionSe
-.public PlayTrapActivationEffect
 .public ov29_022E8104
 .public ov29_022E81F8
 .public ov29_022EA370
@@ -57,7 +55,9 @@
 .public ov29_022FBD80
 .public ov29_02346344
 .public PITFALL_TRAP_DAMAGE
+.public PlayPositionSe
 .public PlaySeByIdIfShouldDisplayEntity
+.public PlayTrapActivationEffect
 .public PrepareItemForPrinting__02345728
 .public RemoveEmptyItemsInBagWrapper
 .public RemoveGroundItem
