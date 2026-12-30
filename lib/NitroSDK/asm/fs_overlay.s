@@ -284,8 +284,8 @@ FS_StartOverlay: ; 0x0207FEBC
 	mov r1, r1, lsr #0x18
 	tst r1, #2
 	beq _0207FF2C
-	ldr r1, _0207FFA4 ; =_020B3364
-	ldr r3, _0207FFA8 ; =_020B3364
+	ldr r1, _0207FFA4 ; =SDK_OVERLAY_DIGEST
+	ldr r3, _0207FFA8 ; =SDK_OVERLAY_DIGEST
 	ldr r2, _0207FFAC ; =0x66666667
 	sub ip, r1, r3
 	smull r1, lr, r2, ip
@@ -335,8 +335,8 @@ _0207FF90:
 	ldmia sp!, {r3, r4, r5, pc}
 	.align 2, 0
 _0207FFA0: .word 0x027FFC40
-_0207FFA4: .word _020B3364
-_0207FFA8: .word _020B3364
+_0207FFA4: .word SDK_OVERLAY_DIGEST
+_0207FFA8: .word SDK_OVERLAY_DIGEST
 _0207FFAC: .word 0x66666667
 	arm_func_end FS_StartOverlay
 
@@ -353,7 +353,7 @@ _0207FFB8:
 	mov r5, r4
 	add r7, r6, r0
 	bl EnableIrqFlag
-	ldr r1, _0208009C ; =_022BCA74
+	ldr r1, _0208009C ; =__global_destructor_chain
 	mov ip, r4
 	ldr lr, [r1]
 	mov r8, lr
@@ -412,7 +412,7 @@ _02080088:
 _02080098:
 	ldmia sp!, {r3, r4, r5, r6, r7, r8, sb, sl, fp, pc}
 	.align 2, 0
-_0208009C: .word _022BCA74
+_0208009C: .word __global_destructor_chain
 	arm_func_end FS_EndOverlay
 
 	arm_func_start FS_UnloadOverlayImage

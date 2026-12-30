@@ -8,7 +8,7 @@
 #include "dungeon_pokemon_attributes.h"
 #include "dungeon_util_static.h"
 #include "exclusive_item.h"
-#include "MSL_C/stdlib.h"
+#include <stdlib.h>
 #include "moves_1.h"
 #include "overlay_29_02344AF8.h"
 #include "dungeon_util_2.h"

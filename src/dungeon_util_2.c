@@ -8,9 +8,9 @@
 #include "main_0202593C.h"
 #include "overlay_29_023000E4.h"
 #include "overlay_29_0234B024.h"
+#include <string.h>
 
 extern struct dungeon *DUNGEON_PTR;
-extern u8 *strcpy(u8 *dest, const u8 *src);
 extern void GetTrapName(char *buf, enum trap_id trap_id);
 extern void PrepareItemForPrinting2(struct preprocessor_args *preprocessor_args, s32 pos, struct item *item);
 extern void SubstitutePlaceholderTrapTags(struct preprocessor_args *preprocessor_args, s32 pos, u32 trap_id);

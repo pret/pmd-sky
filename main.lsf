@@ -9,7 +9,7 @@ Static main
 {
 	Address 0x02000000
 	StackSize 0 2048
-	Object asm/main_rodata_020908D4.o
+	Object asm/main_rodata_02090B40.o
 	Object src/main_02000C6C.o
 	Object asm/main_02000DE0.o
 	Object src/main_02001188.o
@@ -473,6 +473,10 @@ Static main
 	Object lib/NitroSDK/asm/fs_file_3.o
 	Object lib/NitroSDK/asm/fs_rom.o
 	Object lib/NitroSDK/asm/fs_overlay.o
+	Object lib/MSL_C/asm/MSL_ARM_critical_regions_bss.o
+	Object lib/MSL_C/asm/MSL_Common_ansi_files.o (.bss)
+	Object lib/MSL_C/asm/MSL_Common_errno_bss.o
+	Object lib/Runtime/asm/staticinitialize.o (.bss)
 	Object lib/NitroSDK/asm/md5.o
 	Object lib/NitroSDK/asm/dgt.o
 	Object lib/NitroSDK/src/cp_context.o
@@ -493,19 +497,74 @@ Static main
 	Object lib/NitroSDK/src/math/math.o
 	Object lib/NitroSDK/src/math/math_dgt.o
 	Object lib/NitroSDK/asm/math_crc.o
-	Object lib/NitroSDK/src/std/string.o
+	Object lib/NitroSDK/src/std/string_1.o
 	Object lib/NitroSDK/asm/std_string.o
 	Object lib/NitroSDK/src/os/os_printf_1.o
 	Object lib/NitroSDK/asm/os_printf.o
-	Object lib/MSL_C/asm/msl.o
+	Object lib/MSL_C/asm/MSL_ARM_math_arm.o
+	Object lib/MSL_C/asm/MSL_Common_ansi_files.o (.text)
 	Object lib/MSL_C/src/arith.o
     Object lib/MSL_C/asm/MSL_Common_buffer_io.o
-	Object asm/main_02086568.o
-	Object src/main_02089678.o
-	Object asm/main_02089694.o
-	Object src/main_020897AC.o
-	Object asm/main_020897DC.o
+	Object lib/MSL_C/asm/MSL_Common_direct_io.o
+	Object lib/MSL_C/asm/MSL_Common_file_io.o
+	Object lib/MSL_C/asm/MSL_Common_file_pos.o
+	Object lib/MSL_C/asm/MSL_Common_mbstring.o
+	Object lib/MSL_C/asm/MSL_Common_mem.o
+	Object lib/MSL_C/asm/MSL_Common_mem_funcs.o
+	Object lib/MSL_C/asm/MSL_Common_printf.o (.text)
+	Object lib/MSL_C/asm/MSL_Common_rand.o (.text)
+	Object lib/MSL_C/asm/MSL_Common_scanf.o
+	Object lib/MSL_C/src/string.o
+	Object lib/MSL_C/asm/MSL_Common_strtold.o (.text)
+	Object lib/MSL_C/asm/MSL_Common_strtoul.o
+	Object lib/MSL_C/asm/MSL_Common_wchar_io.o
+	Object lib/MSL_C/asm/MSL_Common_wstring.o
+	Object lib/MSL_C/asm/MSL_Common_Embedded_e_pow.o (.text)
+	Object lib/MSL_C/asm/MSL_Common_Embedded_s_copysign.o
+	Object lib/MSL_C/asm/MSL_Common_Embedded_s_fabs.o
+	Object lib/MSL_C/asm/MSL_Common_Embedded_s_frexp.o
+	Object lib/MSL_C/asm/MSL_Common_Embedded_s_ldexp.o
+	Object lib/MSL_C/asm/MSL_Common_Embedded_w_pow.o
+	Object lib/MSL_C/asm/MSL_Common_ansi_fp.o (.text)
+	Object lib/MSL_C/asm/MSL_Common_math_api.o
+	Object lib/MSL_C/asm/MSL_Common_math_sun.o
+	Object lib/MSL_Extras/asm/MSL_Common_extras.o
+	Object lib/Mathlib/asm/_d_add.o
+	Object lib/Mathlib/asm/_d_dtof.o
+	Object lib/Mathlib/asm/_d_dtoull.o
+	Object lib/Mathlib/asm/_d_itod.o
+	Object lib/Mathlib/asm/_d_mul.o
+	Object lib/Mathlib/asm/_d_sqrt.o
+	Object lib/Mathlib/asm/_d_sub.o
+	Object lib/Mathlib/asm/_f_add.o
+	Object lib/Mathlib/asm/_f_cmp.o
+	Object lib/Mathlib/asm/_f_div.o
+	Object lib/Mathlib/asm/_f_ftod.o
+	Object lib/Mathlib/asm/_f_ftoi.o
+	Object lib/Mathlib/asm/_f_itof.o
+	Object lib/Mathlib/asm/_f_mul.o
+	Object lib/Mathlib/asm/_f_sqrt.o
+	Object lib/Mathlib/asm/_f_sub.o
+	Object lib/Mathlib/asm/_ll_div.o
+	Object lib/Mathlib/asm/_ll_mul.o
+	Object lib/Mathlib/asm/_s32_div_f.o
+	Object lib/Mathlib/asm/_u32_div_f.o
+	Object lib/Mathlib/asm/_d_div.o
+	Object lib/Mathlib/asm/ieee_status.o
+	Object lib/Runtime/asm/semihosted_conso.o
+	Object lib/Runtime/asm/staticinitialize.o (.text)
 	Object asm/main_rodata_020A2808.o
+	Object lib/MSL_C/asm/MSL_Common_ctype_rodata.o
+	Object lib/MSL_C/asm/MSL_Common_strtold.o (.rodata)
+	Object lib/MSL_C/asm/MSL_Common_Embedded_e_pow.o (.rodata)
+	Object asm/main_data_020AEF00.o
+	Object asm/main_data_020AFC80.o
+	Object lib/MSL_C/asm/MSL_Common_ansi_files.o (.data)
+	Object lib/MSL_C/asm/MSL_Common_float_data.o
+	Object lib/MSL_C/asm/MSL_Common_locale_data.o
+	Object lib/MSL_C/asm/MSL_Common_printf.o (.data)
+	Object lib/MSL_C/asm/MSL_Common_rand.o (.data)
+	Object lib/MSL_C/asm/MSL_Common_ansi_fp.o (.data)
 }
 
 Autoload ITCM

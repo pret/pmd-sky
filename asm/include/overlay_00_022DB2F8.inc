@@ -1,8 +1,7 @@
 #pragma once
-.public _020AECB0
-.public _020AED30
-.public _020AEDB0
-.public _022BCA70
+.public __ctype_mapC
+.public __lower_mapC
+.public __upper_mapC
 .public _d2f
 .public _dadd
 .public _ddiv
@@ -66,6 +65,7 @@
 .public Dwci_SetBuddyFriendData
 .public Dwci_SetReverseBuddyFlag
 .public EnableIrqFlag
+.public errno
 .public fclose
 .public fcntl
 .public fread

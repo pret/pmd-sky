@@ -1,6 +1,6 @@
 #include "main_0205B354.h"
 #include "main_0202593C.h"
-#include "main_020897AC.h"
+#include <string.h>
 
 extern const char _020A353C[];
 extern const char _020A3544[];

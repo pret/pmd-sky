@@ -1,0 +1,14 @@
+#pragma once
+.public __ctype_mapC
+.public __num2dec
+.public _deq
+.public _dls
+.public _ll_udiv
+.public _u32_div_f
+.public _ull_mod
+.public fabs
+.public memchr
+.public memcpy
+.public strchr
+.public strlen
+.public wcstombs

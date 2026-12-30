@@ -1,6 +1,7 @@
 #include "overlay_24.h"
 #include "main_02001188.h"
 #include "main_020251AC.h"
+#include <string.h>
 
 extern u32 CreateDialogueBox(u32);
 extern void CloseSimpleMenu(s32);
@@ -22,8 +23,6 @@ void SetUnkGameState0x13a6(s32);
 void StrcpyName(const unsigned char*, const unsigned char*);
 void sub_02025304_JP(const unsigned char*, const unsigned char*);
 void ov24_0238A610(s32);
-
-extern u8* strcpy(u8* dest, const u8* src);
 
 s32 ov24_0238C1D4(void)
 {

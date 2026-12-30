@@ -65,6 +65,7 @@
 #include "overlay_29_022FBBEC.h"
 #include "special_move_types.h"
 #include "overlay_29_0230BBAC.h"
+#include <stdlib.h>
 
 struct unk_023535DC {
     u8 field_0x0;
@@ -123,7 +124,6 @@ extern void RestoreRandomMovePP(struct entity* user, struct entity* target, s32 
 extern void SubInitMonster(struct monster* monster, bool8 flag);
 extern bool8 TryEndPetrifiedOrSleepStatus(struct entity *user, struct entity *target);
 extern void TryIncreaseHp(struct entity *user, struct entity *target, s32 hp, s32 a, bool8 b);
-extern s32 abs(s32 n);
 extern int ov10_022BDC68();
 extern int TerminateEffectWrapper();
 extern int ov10_022BF964();

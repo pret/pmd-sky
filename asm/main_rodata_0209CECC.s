@@ -1,5 +1,5 @@
 	.include "asm/macros.inc"
-	.include "main_rodata_020908D4.inc"
+	.include "main_rodata_02090B40.inc"
 
 	.rodata
 

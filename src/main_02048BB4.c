@@ -1,4 +1,5 @@
 #include "main_02048BB4.h"
+#include <string.h>
 
 extern s32 _022AAE70;
 
@@ -6,11 +7,7 @@ extern const char _0209CD4C[];
 
 extern void Debug_Print0(const char *fmt, s32 a, s32 b);
 
-extern s32 strncmp(const char *a, const char *b, s32 n);
-
 extern struct unk_020AFF38 _020AFF38[];
-
-extern char *strncpy(char *d, const char *s, s32 n);
 
 extern char *ReadStringSave(char *dst);
 

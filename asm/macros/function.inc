@@ -7,6 +7,12 @@
 	.arm
 	.endm
 
+	.macro arm_local_func_start name
+	.balign 4, 0
+	.type \name, @function
+	.arm
+	.endm
+
 	.macro arm_func_end name
 	.size \name, .-\name
 	.endm
@@ -14,6 +20,12 @@
 	.macro thumb_func_start name
 	.balign 4, 0
 	.global \name
+	.type \name, @function
+	.thumb
+	.endm
+
+	.macro thumb_local_func_start name
+	.balign 4, 0
 	.type \name, @function
 	.thumb
 	.endm

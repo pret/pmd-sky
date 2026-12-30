@@ -1,10 +1,10 @@
 #include "main_02059334.h"
 #include "save.h"
 #include "main_02014A4C.h"
+#include <string.h>
 
 extern void CopyBitsTo(void *ctx, void *src, s32 nbits);
 extern void Copy16BitsTo(void *stream, void *buf_write);
-extern void* memset(void *s, s32 c, u32 n);
 extern void CopyBitsFrom(void *stream, void *buf_read, s32 nbits);
 extern void Copy16BitsFrom(void *stream, void *buf_read);
 

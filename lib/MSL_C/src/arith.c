@@ -1,4 +1,4 @@
-#include "MSL_C/stdlib.h"
+#include <stdlib.h>
 
 int abs(int value) {
     return value < 0 ? -value : value;

@@ -1,0 +1,15 @@
+#pragma once
+.public __cs
+.public __cs_id
+.public __cs_ref
+.public __files
+.public __flush_line_buffered_output_files
+.public __load_buffer
+.public __prep_buffer
+.public _u32_div_f
+.public fwide
+.public memcpy
+.public OS_LockMutex
+.public OS_TryLockMutex
+.public OS_UnlockMutex
+.public OSi_ThreadInfo

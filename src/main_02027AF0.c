@@ -1,7 +1,6 @@
 #include "main_02027AF0.h"
 #include "window.h"
-
-extern void* memset(void *s, s32 c, u32 n);
+#include <string.h>
 
 void UpdateWindow(s32 window_id)
 {

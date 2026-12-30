@@ -1,0 +1,14 @@
+#pragma once
+.public __float_nan
+.public _dadd
+.public _ddiv
+.public _dflt
+.public _dgr
+.public _dleq
+.public _dmul
+.public _dsqrt
+.public _dsub
+.public _f2d
+.public errno
+.public fabs
+.public scalbn

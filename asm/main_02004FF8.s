@@ -53,7 +53,7 @@ EuclideanNorm__02005050: ; 0x02005050
 	mov r1, r0
 	mov r0, r5
 	bl _fadd
-	bl sqrtf
+	bl _fsqrt
 	ldmia sp!, {r4, r5, r6, pc}
 	arm_func_end EuclideanNorm__02005050
 
@@ -81,7 +81,7 @@ EuclideanNorm__020050B0: ; 0x020050B0
 	mov r1, r0
 	mov r0, r5
 	bl _fadd
-	bl sqrtf
+	bl _fsqrt
 	ldmia sp!, {r4, r5, r6, pc}
 	arm_func_end EuclideanNorm__020050B0
 
