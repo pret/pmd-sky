@@ -1,4 +1,4 @@
-from typing import Any
+from typing import Any, Dict, Tuple
 from ruamel.yaml import YAML
 from ruamel.yaml.emitter import RoundTripEmitter
 
@@ -9,22 +9,25 @@ class YamlManager(object):
         self.yaml_contents = None
         self.yaml_path = None
 
-    def read_yaml(self, yaml_path: str):
+    def read_yaml(self, yaml_path: str) -> Tuple[Dict[str, Any], bool]:
         if yaml_path == self.yaml_path:
-            return self.yaml_contents
+            return self.yaml_contents, False
 
         self.write_yaml()
         self.yaml_path = yaml_path
 
         with open(yaml_path, 'r') as yaml_file:
             self.yaml_contents = yaml.load(yaml_file)
-        return self.yaml_contents
+        return self.yaml_contents, True
 
     def write_yaml(self):
         if self.yaml_path:
             with open(self.yaml_path, 'w') as yaml_file:
                 yaml.dump(self.yaml_contents, yaml_file)
             self.yaml_path = None
+
+    def clear_saved_yaml(self):
+        self.yaml_path = None
 
     def __enter__(self):
         return self

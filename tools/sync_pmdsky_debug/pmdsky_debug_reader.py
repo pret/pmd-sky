@@ -102,13 +102,13 @@ def read_pmdsky_debug_symbols() -> Dict[str, Dict[str, Dict[int, SymbolDetails]]
                     if isinstance(addresses, list):
                         if len(addresses) > 1:
                             for address in addresses:
-                                aliases = [format_symbol_with_address(alias, address) for alias in aliases]
-                                add_symbol_address(address, SymbolDetails(format_symbol_with_address(symbol_name, address), full_file_path, is_data, aliases))
+                                formatted_aliases = [format_symbol_with_address(alias, address) for alias in aliases]
+                                add_symbol_address(address, SymbolDetails(format_symbol_with_address(symbol_name, address), full_file_path, is_data, formatted_aliases))
                         else:
                             add_symbol_address(addresses[0], SymbolDetails(symbol_name, full_file_path, is_data, aliases))
                     elif symbol_name in ALWAYS_APPEND_ADDRESS_SYMBOLS:
-                        aliases = [format_symbol_with_address(alias, address) for alias in aliases]
-                        add_symbol_address(addresses, SymbolDetails(format_symbol_with_address(symbol_name, address), full_file_path, is_data, aliases))
+                        formatted_aliases = [format_symbol_with_address(alias, address) for alias in aliases]
+                        add_symbol_address(addresses, SymbolDetails(format_symbol_with_address(symbol_name, address), full_file_path, is_data, formatted_aliases))
                     else:
                         add_symbol_address(addresses, SymbolDetails(symbol_name, full_file_path, is_data, aliases))
 

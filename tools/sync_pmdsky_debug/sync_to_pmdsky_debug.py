@@ -7,7 +7,7 @@ from ruamel.yaml.comments import CommentedMap
 from ruamel.yaml.scalarint import HexCapsInt, HexInt
 
 from pmdsky_debug_reader import LANGUAGE_KEYS_XMAP_TO_PMDSKY_DEBUG, SYMBOLS_FOLDER, get_pmdsky_debug_location, read_pmdsky_debug_symbols
-from symbol_details import ARM7_RAM_END, ARM7_RAM_START, ITCM_RAM_START_ADDRESSES, NONMATCHING_SYMBOLS_ARM7, NONMATCHING_SYMBOLS_ARM9, WRAM_ADDRESS, WRAM_OFFSET, ARM7_RAM_OFFSET, SymbolDetails
+from symbol_details import ARM7_RAM_END, ARM7_RAM_START, IGNORE_DUPLICATE_SYMBOLS, ITCM_RAM_START_ADDRESSES, NONMATCHING_SYMBOLS_ARM7, NONMATCHING_SYMBOLS_ARM9, WRAM_ADDRESS, WRAM_OFFSET, ARM7_RAM_OFFSET, SymbolDetails
 from xmap_reader import HEADER_FOLDER, read_xmap_symbols
 from yaml_writer import YamlManager, yaml
 
@@ -26,13 +26,22 @@ multiple_symbol_suffix = re.compile(r'__[\dA-F]{8}(?:_[\w]{2})?$')
 
 def get_base_symbol_name(symbol_name: str) -> str:
     if multiple_symbol_suffix.search(symbol_name):
-        return symbol_name[:symbol.name.find('__')]
+        return symbol_name[:symbol_name.rfind('__')]
     return symbol_name
 
+# Caches the symbol arrays that have been read for a given path from read_symbol_array.
+# The YAML is not written to until all symbols are processed, so retain the working copies of the symbol array.
+working_symbol_yamls: Dict[str, Dict[str, Any]] = {}
 def read_symbol_array(symbol_path: str, symbol_type_key: str, yaml_manager: YamlManager) -> List[Any]:
-    symbols_yaml_outer: Dict[str, Any] = yaml_manager.read_yaml(symbol_path)
+    symbols_yaml_outer, new_file = yaml_manager.read_yaml(symbol_path)
+    if new_file:
+        working_symbol_yamls[symbol_path] = symbols_yaml_outer
+    else:
+        symbols_yaml_outer = working_symbol_yamls[symbol_path]
+
     symbols_yaml: Dict[str, Any] = symbols_yaml_outer[list(symbols_yaml_outer.keys())[0]]
-    return symbols_yaml[symbol_type_key]
+    symbol_array: List[Any] = symbols_yaml[symbol_type_key]
+    return symbol_array
 
 def find_symbol_in_header(symbol_name: str, is_data: bool, header_contents: List[str]) -> int | None:
     for i, line in enumerate(header_contents):
@@ -48,8 +57,9 @@ class SubsymbolDir:
 
 subsymbol_dirs = {}
 
+
 def sync_xmap_symbol(address: int, symbol: SymbolDetails, language: str, section_name: str, yaml_manager: YamlManager, pmdsky_debug_section: Dict[int, SymbolDetails]):
-    if default_symbol_name.match(symbol.name):
+    if default_symbol_name.match(symbol.name) or symbol.name in IGNORE_DUPLICATE_SYMBOLS:
         return
 
     language_key = LANGUAGE_KEYS_XMAP_TO_PMDSKY_DEBUG[language]
@@ -160,7 +170,7 @@ def sync_xmap_symbol(address: int, symbol: SymbolDetails, language: str, section
     # Find the existing symbol and replace its address, or make a new one if it isn't there.
     symbol_preexisting = False
     insert_index = None
-    target_header_line = None
+    target_header_line = -1
     for i, symbol_entry in enumerate(symbol_array):
         if base_symbol_name == symbol_entry['name']:
             matching_symbol_entry = symbol_entry
@@ -171,13 +181,15 @@ def sync_xmap_symbol(address: int, symbol: SymbolDetails, language: str, section
             # This will be used as an anchor when appending to the header file.
             symbol_header_line = find_symbol_in_header(symbol_entry['name'], symbol.is_data, header_contents)
             if symbol_header_line is not None and insert_index is None:
-                target_header_line = symbol_header_line - 1
+                target_header_line = max(target_header_line, symbol_header_line)
             if language_key in symbol_entry['address']:
                 current_symbol_address: int | List[int] = symbol_entry['address'][language_key]
                 if isinstance(current_symbol_address, list):
                     current_symbol_address = current_symbol_address[0]
                 if current_symbol_address > address and insert_index is None:
                     insert_index = i
+                    if symbol_header_line is not None:
+                        target_header_line -= 1
     if not matching_symbol_entry:
         matching_symbol_entry = {
             'name': base_symbol_name,
@@ -242,7 +254,7 @@ def sync_xmap_symbol(address: int, symbol: SymbolDetails, language: str, section
 
     # Look for the symbol that was immediately before the new symbol in the YAML.
     # The new symbol will be added directly after this anchor symbol.
-    if target_header_line is None:
+    if target_header_line == -1:
         if 'arm9' in header_path:
             for i, line in enumerate(header_contents):
                 if line.startswith('// If declaring'):
