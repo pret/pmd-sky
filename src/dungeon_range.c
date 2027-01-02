@@ -3,7 +3,7 @@
 #include "dungeon.h"
 #include "dungeon_map_access.h"
 #include "dungeon_range_2.h"
-#include "MSL_C/stdlib.h"
+#include <stdlib.h>
 
 extern struct dungeon *DUNGEON_PTR[];
 

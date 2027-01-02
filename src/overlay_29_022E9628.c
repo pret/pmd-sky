@@ -5,7 +5,7 @@
 #include "dg_uty.h"
 #include "dg_random.h"
 #include "main_02001188.h"
-#include "MSL_C/stdlib.h"
+#include <stdlib.h>
 
 extern struct dungeon *DUNGEON_PTR[2];
 

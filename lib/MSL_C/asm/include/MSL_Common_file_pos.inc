@@ -1,0 +1,11 @@
+#pragma once
+.public __cs
+.public __cs_id
+.public __cs_ref
+.public __files
+.public __flush_buffer
+.public errno
+.public OS_LockMutex
+.public OS_TryLockMutex
+.public OS_UnlockMutex
+.public OSi_ThreadInfo

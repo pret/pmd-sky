@@ -6,13 +6,13 @@
 #include "main_02059A74.h"
 #include "main_0205B690.h"
 #include "main_0205C440.h"
+#include <string.h>
 
 extern union unkStruct_020B0A54_union _020B0A54;
 extern u32 _022B57BC;
 
 extern void InitBitstreamForWrite(struct bitstream *stream, u32 v1, u32 v2);
 extern void CopyBitsFrom(struct bitstream *stream, void *buf_read, s32 nbits);
-extern void* memset(void *s, s32 c, u32 n);
 extern void Copy16BitsFrom(struct bitstream *stream, void *buf_read);
 extern void BitstreamDebug(struct bitstream *stream);
 extern void WriteMissionMtState(void);

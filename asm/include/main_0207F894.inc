@@ -7,9 +7,6 @@
 .public _020B2C84
 .public _020B2D88
 .public _020B2ED0
-.public _020B2ED4
-.public _020B2FBC
-.public _020B3364
 .public _022BB5EC
 .public _022BB5FC
 .public _022BB604
@@ -40,8 +37,7 @@
 .public _022BC228
 .public _022BC22C
 .public _022BC650
-.public _022BCA74
-.public _f2d
+.public __global_destructor_chain
 .public _ll_udiv
 .public Card_CheckEnabled
 .public CARD_Init
@@ -83,7 +79,6 @@
 .public DGT_Hash2Reset
 .public DGT_Hash2SetSource
 .public EnableIrqFlag
-.public fflush
 .public FS_CloseFile
 .public FS_InitArchive
 .public FS_InitFile
@@ -145,6 +140,7 @@
 .public Rtci_ReadRawTimeAsync
 .public Rtci_WriteRawStatus2Async
 .public sDayOfYear
+.public SDK_OVERLAY_DIGEST
 .public SetIrqFlag
 .public SVC_CpuSet
 .public SVC_WaitByLoop

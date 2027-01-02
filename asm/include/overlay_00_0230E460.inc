@@ -1,7 +1,6 @@
 #pragma once
-.public _020AECB0
-.public _020AEDB0
-.public _msl_strnicmp__0208E248
+.public __ctype_mapC
+.public __lower_mapC
 .public _s32_div_f
 .public _u32_div_f
 .public abs
@@ -288,6 +287,7 @@
 .public strcmp
 .public strcpy
 .public strlen
+.public strncasecmp
 .public strncmp
 .public strstr
 .public TableCount_Gsi

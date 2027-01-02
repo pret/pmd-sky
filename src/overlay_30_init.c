@@ -5,6 +5,7 @@
 #include "overlay_29_022F7364.h"
 #include "dungeon_map_access.h"
 #include <nitro.h>
+#include <string.h>
 
 extern struct dungeon *DUNGEON_PTR;
 
@@ -148,7 +149,6 @@ s32 sub_02048DC4(s32);
 void sub_02034D0C(void);
 
 struct trap* GetTrapInfo(struct entity*);
-void memset(void*, s32, s32);                                 /* extern */
 
 s32 ov30_02382A34(void)
 {

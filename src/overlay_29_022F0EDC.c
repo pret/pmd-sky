@@ -22,6 +22,7 @@
 #include "overlay_29_022EC7E8.h"
 #include "overlay_29_022E9FC0.h"
 #include "overlay_29_0234B104.h"
+#include <stdlib.h>
 
 #ifdef JAPAN
 #define SET_LEADER_ACTION_DATA_OFFSET -0x2C1
@@ -76,7 +77,6 @@ extern s32 TalkToTeamMemberInFront();
 extern s32 TryPointCameraToMonster();
 extern s32 WaitUntilAlertBoxPauseIsOver();
 extern s32 YesNoMenu();
-extern s32 abs();
 extern s32 ov29_022E0B44();
 extern void ov29_022E0C2C(u32);
 extern s32 ov29_022E0C3C();

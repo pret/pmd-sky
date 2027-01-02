@@ -1,0 +1,16 @@
+#pragma once
+.public __ctype_mapC
+.public __dec2num
+.public __double_huge
+.public __float_huge
+.public __StringRead
+.public __upper_mapC
+.public _dgr
+.public _dls
+.public _dneq
+.public _dsub
+.public _f2d
+.public _fsub
+.public errno
+.public fabs
+.public nan

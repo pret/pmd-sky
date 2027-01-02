@@ -1,0 +1,14 @@
+	.include "asm/macros.inc"
+	.include "include/MSL_Common_float_data.inc"
+
+	.data
+	.global __float_huge
+__float_huge:
+	.byte 0x00, 0x00, 0x80, 0x7F
+	.global __float_nan
+__float_nan:
+	.byte 0xFF, 0xFF, 0xFF, 0x7F
+	.global __double_huge
+__double_huge:
+	.byte 0x00, 0x00, 0x00, 0x00
+	.byte 0x00, 0x00, 0xF0, 0x7F

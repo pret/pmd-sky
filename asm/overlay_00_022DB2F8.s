@@ -1519,7 +1519,7 @@ _022DC63C:
 	ldr r0, _022DC8A0 ; =ov00_02326CB4
 	mov r2, #0
 	ldr r1, [r0, #8]
-	ldr r0, _022DC8A8 ; =_022BCA70
+	ldr r0, _022DC8A8 ; =errno
 	str r2, [sp]
 	str r2, [r0]
 	add r0, r1, #0x1000
@@ -1527,7 +1527,7 @@ _022DC63C:
 	ldr r1, _022DC8AC ; =ov00_02318C70
 	bl Dwc_Http_GetResult
 	bl atoi
-	ldr r1, _022DC8A8 ; =_022BCA70
+	ldr r1, _022DC8A8 ; =errno
 	ldr r1, [r1]
 	cmp r1, #0x22
 	bne _022DC694
@@ -1677,7 +1677,7 @@ _022DC898:
 	.align 2, 0
 _022DC8A0: .word ov00_02326CB4
 _022DC8A4: .word ov00_02318C68
-_022DC8A8: .word _022BCA70
+_022DC8A8: .word errno
 _022DC8AC: .word ov00_02318C70
 _022DC8B0: .word 0x00004E85
 _022DC8B4: .word ov00_02318C7C
@@ -4019,7 +4019,7 @@ _022DE938:
 	bl Dwc_Http_GetResult
 	bl atoi
 	mov r6, r0
-	ldr r0, _022DF640 ; =_022BCA70
+	ldr r0, _022DF640 ; =errno
 	ldr r0, [r0]
 	cmp r0, #0x22
 	bne _022DE968
@@ -4513,7 +4513,7 @@ _022DF054:
 	bl Dwc_Http_GetResult
 	bl atoi
 	mov r6, r0
-	ldr r0, _022DF640 ; =_022BCA70
+	ldr r0, _022DF640 ; =errno
 	ldr r0, [r0]
 	cmp r0, #0x22
 	bne _022DF090
@@ -4563,7 +4563,7 @@ _022DF0E4:
 _022DF118:
 	add r0, sp, #0x2c
 	bl atoi
-	ldr r1, _022DF640 ; =_022BCA70
+	ldr r1, _022DF640 ; =errno
 	ldr r1, [r1]
 	cmp r1, #0x22
 	bne _022DF148
@@ -4728,7 +4728,7 @@ _022DF378:
 	strb r1, [sl, r0]
 	mov r0, sl
 	bl atoi
-	ldr r1, _022DF640 ; =_022BCA70
+	ldr r1, _022DF640 ; =errno
 	ldr r1, [r1]
 	cmp r1, #0x22
 	bne _022DF3B0
@@ -4918,7 +4918,7 @@ _022DF630: .word ov00_02319084
 _022DF634: .word ov00_02326CF0
 _022DF638: .word OSi_ThreadInfo
 _022DF63C: .word ov00_02319198
-_022DF640: .word _022BCA70
+_022DF640: .word errno
 _022DF644: .word 0x0000012E
 _022DF648: .word ov00_02318BC8
 _022DF64C: .word 0x00004E20
@@ -5011,7 +5011,7 @@ Dwc_Auth_SetNasTimeDiff: ; 0x022DF6F4
 	mov r1, r6
 	bl strcpy
 	mov r2, #0
-	ldr r1, _022DF904 ; =_022BCA70
+	ldr r1, _022DF904 ; =errno
 	add r0, sp, #0xc
 	strb r2, [sp, #7]
 	strb r2, [sp, #0xb]
@@ -5021,7 +5021,7 @@ Dwc_Auth_SetNasTimeDiff: ; 0x022DF6F4
 	strb r2, [sp, #0x19]
 	str r2, [r1]
 	bl atoi
-	ldr r1, _022DF904 ; =_022BCA70
+	ldr r1, _022DF904 ; =errno
 	str r0, [sp, #0x2c]
 	ldr r1, [r1]
 	cmp r1, #0x22
@@ -5048,12 +5048,12 @@ _022DF810:
 	ldr r0, [sp, #0x30]
 	cmp r0, #0xc
 	bhi _022DF8F4
-	ldr r1, _022DF904 ; =_022BCA70
+	ldr r1, _022DF904 ; =errno
 	mov r2, #0
 	add r0, sp, #5
 	str r2, [r1]
 	bl atoi
-	ldr r1, _022DF904 ; =_022BCA70
+	ldr r1, _022DF904 ; =errno
 	str r0, [sp, #0x34]
 	ldr r0, [r1]
 	cmp r0, #0x22
@@ -5062,7 +5062,7 @@ _022DF810:
 	add r0, sp, #0x11
 	str r2, [r1]
 	bl atoi
-	ldr r1, _022DF904 ; =_022BCA70
+	ldr r1, _022DF904 ; =errno
 	str r0, [sp, #0x20]
 	ldr r0, [r1]
 	cmp r0, #0x22
@@ -5071,7 +5071,7 @@ _022DF810:
 	add r0, sp, #0x14
 	str r2, [r1]
 	bl atoi
-	ldr r1, _022DF904 ; =_022BCA70
+	ldr r1, _022DF904 ; =errno
 	str r0, [sp, #0x24]
 	ldr r0, [r1]
 	cmp r0, #0x22
@@ -5080,7 +5080,7 @@ _022DF810:
 	add r0, sp, #0x17
 	str r2, [r1]
 	bl atoi
-	ldr r1, _022DF904 ; =_022BCA70
+	ldr r1, _022DF904 ; =errno
 	str r0, [sp, #0x28]
 	ldr r0, [r1]
 	cmp r0, #0x22
@@ -5108,7 +5108,7 @@ _022DF8F4:
 	ldmia sp!, {r3, r4, r5, r6, r7, r8, pc}
 	.align 2, 0
 _022DF900: .word ov00_02319298
-_022DF904: .word _022BCA70
+_022DF904: .word errno
 _022DF908: .word ov00_02319268
 _022DF90C: .word ov00_02326D54
 	arm_func_end Dwc_Auth_SetNasTimeDiff
@@ -5448,7 +5448,7 @@ _022DFD84:
 	ldmia sp!, {r3, r4, pc}
 _022DFDB0:
 	bl atoi
-	ldr r1, _022DFF30 ; =_022BCA70
+	ldr r1, _022DFF30 ; =errno
 	mov r2, r0
 	ldr r0, [r1]
 	cmp r0, #0x22
@@ -5486,7 +5486,7 @@ _022DFE04:
 _022DFE38:
 	add r0, sp, #0
 	bl atoi
-	ldr r1, _022DFF30 ; =_022BCA70
+	ldr r1, _022DFF30 ; =errno
 	mov r2, r0
 	ldr r0, [r1]
 	cmp r0, #0x22
@@ -5549,7 +5549,7 @@ _022DFF20: .word ov00_02326D68
 _022DFF24: .word 0xFFFF9DF3
 _022DFF28: .word ov00_0231930C
 _022DFF2C: .word ov00_02319314
-_022DFF30: .word _022BCA70
+_022DFF30: .word errno
 _022DFF34: .word 0xFFFF9E58
 _022DFF38: .word ov00_02319320
 _022DFF3C: .word 0xFFFFA240
@@ -31086,7 +31086,7 @@ _strlwr: ; 0x022F5548
 	mov r2, r0
 	cmp r3, #0
 	beq _022F5580
-	ldr r1, _022F5588 ; =_020AECB0
+	ldr r1, _022F5588 ; =__lower_mapC
 _022F555C:
 	cmp r3, #0
 	blt _022F5570
@@ -31102,7 +31102,7 @@ _022F5580:
 	mov r0, r2
 	bx lr
 	.align 2, 0
-_022F5588: .word _020AECB0
+_022F5588: .word __lower_mapC
 	arm_func_end _strlwr
 
 	arm_func_start SocketStartUp_Ghi
@@ -41408,7 +41408,7 @@ _022FE3C0:
 	mov r3, #0
 	ldr lr, [sp, #8]
 	mov ip, #1
-	ldr r1, _022FE448 ; =_020AEDB0
+	ldr r1, _022FE448 ; =__ctype_mapC
 	mov r2, r3
 	b _022FE3E0
 _022FE3D8:
@@ -41444,7 +41444,7 @@ _022FE41C:
 	ldmia sp!, {r4, r5, r6, pc}
 	.align 2, 0
 _022FE444: .word ov00_0231ABA0
-_022FE448: .word _020AEDB0
+_022FE448: .word __ctype_mapC
 	arm_func_end GhiParseStatus
 
 	arm_func_start GhiDoReceivingStatus
@@ -41932,7 +41932,7 @@ _022FEAEC:
 	cmp r0, #0
 	beq _022FEC14
 	add r4, r0, #9
-	ldr r1, _022FEDC4 ; =_020AEDB0
+	ldr r1, _022FEDC4 ; =__ctype_mapC
 	mov r2, #0
 	b _022FEB14
 _022FEB10:
@@ -41954,7 +41954,7 @@ _022FEB3C:
 	cmp r0, #0
 	bne _022FEB10
 	mov r3, r4
-	ldr r1, _022FEDC4 ; =_020AEDB0
+	ldr r1, _022FEDC4 ; =__ctype_mapC
 	mov r2, #0
 	b _022FEB58
 _022FEB54:
@@ -42132,7 +42132,7 @@ _022FEDB4: .word ov00_0231AB3C
 _022FEDB8: .word ov00_0231ABB4
 _022FEDBC: .word ov00_0231ABB8
 _022FEDC0: .word ov00_0231ABC0
-_022FEDC4: .word _020AEDB0
+_022FEDC4: .word __ctype_mapC
 _022FEDC8: .word ov00_0231ABCC
 _022FEDCC: .word ov00_0231ABDC
 _022FEDD0: .word ov00_023184AC
@@ -50099,7 +50099,7 @@ _02305E94:
 	blt _02305EB0
 	cmp r1, #0x80
 	bge _02305EB0
-	ldr r0, _023062B0 ; =_020AED30
+	ldr r0, _023062B0 ; =__upper_mapC
 	ldrb r1, [r0, r1]
 _02305EB0:
 	mov r0, r1, lsl #0x18
@@ -50382,7 +50382,7 @@ _023062A0: .word ov00_0231B4F0
 _023062A4: .word ov00_0231B4FC
 _023062A8: .word ov00_0231B6D4
 _023062AC: .word ov00_0231B508
-_023062B0: .word _020AED30
+_023062B0: .word __upper_mapC
 _023062B4: .word ov00_0231B60C
 _023062B8: .word ov00_0231B610
 _023062BC: .word ov00_0231B614

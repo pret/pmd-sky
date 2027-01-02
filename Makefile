@@ -10,8 +10,12 @@ OPTFLAGS_SDK   := -O4,p
 include config.mk
 
 ALL_BUILDDIRS  := $(BUILD_DIR)/lib
+EXTRA_LIB_OBJS := $(BUILD_DIR)/lib/NitroSDK/src/std/string_1.o
 include common.mk
 include filesystem.mk
+
+$(BUILD_DIR)/lib/NitroSDK/src/std/string_1.o: $(BUILD_DIR)/lib/NitroSDK/src/std/string.o
+	cp $< $@
 
 ROM             := $(BUILD_DIR)/$(buildname).nds
 BANNER          := $(ROM:%.nds=%.bnr)

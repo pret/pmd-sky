@@ -3035,7 +3035,7 @@ _02310D10:
 	add r3, r5, #1
 	cmp r0, #0
 	beq _02310D68
-	ldr r1, _02310DF8 ; =_020AEDB0
+	ldr r1, _02310DF8 ; =__ctype_mapC
 	mov r2, #0
 _02310D28:
 	cmp r0, #0
@@ -3099,7 +3099,7 @@ _02310DDC:
 	add sp, sp, #0x104
 	ldmia sp!, {r4, r5, r6, r7, r8, sb, pc}
 	.align 2, 0
-_02310DF8: .word _020AEDB0
+_02310DF8: .word __ctype_mapC
 _02310DFC: .word 0x0000FFFF
 	arm_func_end Gt2StringToAddress
 
@@ -8172,7 +8172,7 @@ _023152D8:
 	mov r1, #0
 	b _023152F0
 _023152E0:
-	ldr r1, _02315308 ; =_020AEDB0
+	ldr r1, _02315308 ; =__ctype_mapC
 	mov r2, r2, lsl #1
 	ldrh r1, [r1, r2]
 	and r1, r1, #8
@@ -8184,7 +8184,7 @@ _023152F0:
 	ldmia sp!, {r4, r5, r6, pc}
 	.align 2, 0
 _02315304: .word ov00_0231D3A4
-_02315308: .word _020AEDB0
+_02315308: .word __ctype_mapC
 	arm_func_end SbServerGetIntValueA
 
 	arm_func_start SbServerGetPublicInetAddress
@@ -8522,7 +8522,7 @@ SbServerParseQR2FullKeysSplit: ; 0x023156D4
 	mov r2, r0
 	ldr r0, _02315924 ; =ov00_0231D3B8
 	mov r1, r4
-	bl _msl_strnicmp__0208E248
+	bl strncasecmp
 	cmp r0, #0
 	addne sp, sp, #0x84
 	ldmneia sp!, {r4, r5, r6, r7, r8, sb, sl, fp, pc}
@@ -8667,7 +8667,7 @@ StringHash: ; 0x0231592C
 	mov ip, #0
 	cmp lr, #0
 	beq _0231596C
-	ldr r3, _0231597C ; =_020AECB0
+	ldr r3, _0231597C ; =__lower_mapC
 	ldr r2, _02315980 ; =0x9CCF9319
 _02315948:
 	cmp lr, #0
@@ -8686,7 +8686,7 @@ _0231596C:
 	mov r0, r1
 	ldmia sp!, {r3, pc}
 	.align 2, 0
-_0231597C: .word _020AECB0
+_0231597C: .word __lower_mapC
 _02315980: .word 0x9CCF9319
 	arm_func_end StringHash
 
@@ -9347,7 +9347,7 @@ StringHash_Sb: ; 0x02316138
 	mov ip, #0
 	cmp lr, #0
 	beq _02316178
-	ldr r3, _02316188 ; =_020AECB0
+	ldr r3, _02316188 ; =__lower_mapC
 	ldr r2, _0231618C ; =0x9CCF9319
 _02316154:
 	cmp lr, #0
@@ -9366,7 +9366,7 @@ _02316178:
 	mov r0, r1
 	ldmia sp!, {r3, pc}
 	.align 2, 0
-_02316188: .word _020AECB0
+_02316188: .word __lower_mapC
 _0231618C: .word 0x9CCF9319
 	arm_func_end StringHash_Sb
 

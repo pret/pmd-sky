@@ -2,7 +2,7 @@
 #include "dungeon.h"
 #include "dungeon_map_access.h"
 #include "main_0201BCCC.h"
-#include "MSL_C/stdlib.h"
+#include <stdlib.h>
 
 struct unk_0237C888 {
     u16 field_0x0;

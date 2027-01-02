@@ -6,14 +6,13 @@
 #include "monster_data.h"
 #include "ground_bg.h"
 #include <stdarg.h>
+#include <string.h>
 
 extern void LoadFileFromRom(struct iovec *iov, const char *filepath, u32 flags);
 extern s32 GetAtSize(void *data);
 extern void DecompressAtNormalVeneer(void *dest, u32 size, void *src);
 extern void LoadM2nAndN2m(void);
 extern s16 GetBaseForm(s16 id);
-extern u8 *strncpy(u8 *dst, const u8 *src, u32 n);
-extern s32 vsprintf(u8 *str, const u8 *format, va_list ap);
 
 extern const char _020A31B8[];
 extern const char _020A31D4[];

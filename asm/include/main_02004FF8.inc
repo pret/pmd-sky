@@ -37,6 +37,7 @@
 .public _fadd
 .public _fflt
 .public _fmul
+.public _fsqrt
 .public _s32_div_f
 .public abs
 .public Card_IsPulledOut
@@ -67,7 +68,6 @@
 .public Rtc_GetDateTime
 .public Rtc_Init
 .public sprintf
-.public sqrtf
 .public strcat
 .public strcmp
 .public strcpy
